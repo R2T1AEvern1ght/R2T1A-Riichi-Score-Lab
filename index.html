@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>R2T1A Riichi Score Lab v1.0.22</title><link rel="canonical" href="https://www.rr2t1ariichiscorelab.com/"><meta name="description" content="R2T1A Riichi Score Lab — free Riichi Mahjong score calculator for Han, Fu, points and yaku in English, Chinese and Japanese."><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>R2T1A Riichi Score Lab v1.0.23</title><link rel="canonical" href="https://www.rr2t1ariichiscorelab.com/"><meta name="description" content="R2T1A Riichi Score Lab — free Riichi Mahjong score calculator for Han, Fu, points and yaku in English, Chinese and Japanese."><style>
 :root{--bg:#091321;--panel:#111f30;--panel2:#16273a;--line:#2b4154;--text:#edf7ff;--muted:#9bb5c9;--accent:#52b9e9;--yellow:#f2ca7e;--good:#7de3b0;--bad:#fa9c98}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#193954 0,transparent 40%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.shell{max-width:1160px;margin:auto;padding:26px 18px 65px}.top{display:flex;justify-content:space-between;gap:20px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:800}.brand h1{margin:5px 0;font-size:clamp(27px,4vw,42px);letter-spacing:-1.3px}.sub{color:var(--muted);margin:4px 0 0}.lang{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px;color:white}.hero{background:linear-gradient(120deg,#173c55,#122335);border:1px solid #355771;border-radius:20px;padding:20px;margin:24px 0;display:flex;justify-content:space-between;gap:16px;align-items:center}.hero p{color:var(--muted);margin:7px 0 0}.tabs{display:flex;gap:9px;margin-bottom:20px;flex-wrap:wrap}.tab{border-radius:12px;padding:12px 18px;color:var(--muted);border:1px solid var(--line);background:var(--panel)}.tab.active{color:var(--bg);background:var(--accent);font-weight:800}.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);gap:20px}.panel{background:rgba(17,31,48,.94);border:1px solid var(--line);padding:20px;border-radius:18px;min-width:0}.panel h2{font-size:19px;margin:0 0 6px}.hint{font-size:13px;color:var(--muted);line-height:1.55}.sect{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.sect h3{font-size:14px;margin:0 0 12px}.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field label{color:var(--muted);font-size:12px;font-weight:700}select,input[type=number],input[type=text]{min-width:0;width:100%;background:#0c1a2a;border:1px solid #345066;color:var(--text);border-radius:10px;padding:10px}.option{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px}.option input{accent-color:var(--accent)}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grow{flex:1}.btn{border-radius:10px;padding:10px 14px;background:#1f3d53;border:1px solid #39627c;color:var(--text)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#062032;font-weight:800}.btn.secondary{font-size:12px}.status{border:1px solid #375268;border-radius:12px;background:#0d2031;padding:12px;font-size:13px;line-height:1.5}.status.good{border-color:#37745f;color:var(--good)}.status.bad{border-color:#81555a;color:var(--bad)}.results{position:sticky;top:16px;align-self:start}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}.metric{padding:13px 8px;background:#192e42;border-radius:12px;text-align:center}.metric b{display:block;font-size:clamp(18px,2.5vw,25px);font-variant-numeric:tabular-nums}.metric span{display:block;font-size:12px;color:var(--muted);margin-top:3px}.big{font-size:25px;font-weight:900;color:var(--yellow);margin:4px 0 13px}.payrow{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);gap:9px}.payrow strong{font-variant-numeric:tabular-nums}.furow{display:flex;justify-content:space-between;margin:9px 0;color:var(--muted);gap:12px}.furow b{color:var(--text)}.tiles{display:flex;flex-wrap:wrap;gap:5px;min-height:55px;background:#0c1a2a;border:1px dashed #355266;padding:10px;border-radius:12px;align-items:center}.tile{border:1px solid #c5d2d7;background:#f6f6ed;color:#16222c;min-width:32px;height:45px;padding:3px;border-radius:5px;font-weight:900;box-shadow:0 3px 0 #9ba5aa;position:relative;font-size:20px}.tile.red{color:#d64f51}.tile.black{color:#17202b}.tile.white-honor{color:#a2aab2;text-shadow:0 0 1px #222}.tile.disabled-tile{opacity:.32;cursor:not-allowed;box-shadow:none}.tile.blue{color:#2684bf}.tile.green{color:#218967}.tile.selected{outline:3px solid var(--accent);transform:translateY(-3px)}.tile .small{font-size:9px;position:absolute;bottom:2px;right:3px;color:#6a7480}.picker{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}.picker .tile{min-width:29px;height:41px}.groupCard{background:#0c1a2a;border:1px solid var(--line);border-radius:12px;padding:10px;margin:9px 0}.groupHeader{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.groupHeader strong{font-size:13px}.groupCard .tiles{min-height:48px;padding:6px}.chip{display:inline-block;font-size:11px;padding:3px 7px;border-radius:9px;background:#28445b;color:#c8d8e8}.hidden{display:none!important}footer{text-align:center;color:var(--muted);margin-top:28px;font-size:13px;line-height:1.85}a{color:#9bdafa}.chiplist{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}.badge{border:1px solid #376078;background:#143047;padding:7px 10px;border-radius:8px;font-size:12px}.info{border-left:3px solid var(--yellow);padding-left:10px}.separator{height:1px;background:var(--line);margin:15px 0}@media(max-width:830px){.grid{grid-template-columns:1fr}.results{position:static}.hero{align-items:flex-start;flex-direction:column}}@media(max-width:480px){.fields{grid-template-columns:1fr}.shell{padding:16px 12px}.panel{padding:14px}.top{flex-wrap:wrap}.tile{min-width:29px}}
 
 /* v0.8: subtle, accessible interaction motion; styling and calculations unchanged */
@@ -284,14 +284,43 @@ footer strong{color:#f0d1a2}
 .scan-img-lightbox canvas{max-width:95vw;max-height:75vh;object-fit:contain;image-rendering:pixelated;background:#fff;border-radius:8px}
 @media(max-width:600px){.scan-panel{padding:12px}.scan-handle{width:25px;height:25px}.scan-viewport{margin:14px auto}}
 
-/* v1.0.22 AI object detection preview. */
+/* v1.0.23 AI object detection preview. */
 .scan-detection-map{border:1px solid #496d85;border-radius:10px;padding:8px;background:#071523;margin:10px 0;overflow:hidden}
 .scan-detection-map canvas{display:block;max-width:100%;width:auto;height:auto;max-height:350px;margin:auto}
 .scan-review-item canvas{max-height:200px;min-height:95px;image-rendering:auto;background:#f5f2ed;border-radius:6px}
 .scan-review-grid{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
 .scan-tile-quality{font-variant-numeric:tabular-nums}
 .scan-img-lightbox canvas{image-rendering:auto;max-width:90vw;max-height:75vh}
-</style></head><body><main class="shell"><div class="top"><div class="brand"><div class="eyebrow">R2T1A • MAHJONG TOOLS</div><h1 id="heading">R2T1A RIICHI SCORE LAB <span class="reference-note">(Reference only)</span></h1><p class="sub" data-i="subtitle">Hand builder · Fu · Han · Point settlement</p></div><select id="language" class="lang" aria-label="Language"><option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option></select><div class="design-switch" role="group" aria-labelledby="designModeLabel"><label id="designModeLabel">Design</label><div class="design-buttons"><button type="button" class="design-button" data-design-choice="original" aria-pressed="true">Original</button><button type="button" class="design-button" data-design-choice="minimal" aria-pressed="false">Minimal</button><button type="button" class="design-button" data-design-choice="premium" aria-pressed="false">Premium</button></div></div></div><div class="hero"><div><b data-i="preview">RIICHI MAHJONG SCORE CALCULATOR</b><p data-i="previewText">Calculate Fu, Han and Points with quick scoring or a complete tile-based hand builder. Supports English, Chinese and Japanese.</p></div><span class="chip">v1.0.22</span></div><nav class="tabs"><button id="regularTab" class="tab active" onclick="switchTab('regular')">🀄 Regular Calculation</button><button id="fastTab" class="tab" onclick="switchTab('fast')">⚡ Fast Calculation</button></nav><div class="grid"><section class="panel"><div id="fastPage" class="hidden"><h2 data-i="fastTitle">Fast Calculation</h2><p class="hint" data-i="fastHelp">Enter Fu and Han directly, or use the meld-based Fu builder below.</p><div class="fields"><div class="field"><label data-i="han">Han (翻)</label><input id="fHan" type="number" min="0" max="30" value="2"></div><div class="field"><label data-i="fuMode">Fu calculation</label><select id="fFuMode"><option value="manual">Manual Fu</option><option value="builder">Meld builder</option></select></div></div><div id="manualFu" class="sect"><div class="field"><label data-i="fu">Fu (符)</label><select id="fFu"><option value="20">20</option><option value="25">25</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option><option value="60">60</option><option value="70">70</option><option value="80">80</option><option value="90">90</option><option value="100">100</option><option value="110">110</option><option value="120">120</option></select></div></div><div id="builderFu" class="hidden"><div class="sect"><div class="field" style="margin-bottom:12px"><label>Hand openness</label><select id="fClosed"><option value="closed">Closed / 门前 / 門前</option><option value="open">Open / 副露 / 鳴き</option></select></div><h3 data-i="meldBuilder">Fu meld builder</h3><label class="option"><input id="fChi" type="checkbox"><span data-i="sevenPairs">Seven pairs (25 Fu)</span></label><div id="fBuilderBody"><div id="fMelds"></div><div class="fields"><div class="field"><label data-i="pair">Pair</label><select id="fPair"></select></div><div class="field"><label data-i="wait">Wait</label><select id="fWait"></select></div></div></div></div></div></div><div id="regularPage"><h2 data-i="regularTitle">Regular Calculation</h2><p class="hint" data-i="regularHelp">Add 13 tiles to your concealed area, plus any called melds. Then choose the winning tile. Each regular hand must contain four melds and one pair.</p><p class="step-order-notice" data-i="stepOrderNotice">⚠ Please complete the steps in order (0 → 4) for accurate calculation.</p><div class="sect"><h3>0 · <span data-i="openArea">Open Area / Melds</span> <span class="optional-meld-badge" id="optionalMeldBadge">Optional</span></h3><p class="hint" data-i="openHelp">Add 3 or 4 tiles to each meld group. The calculator auto-detects Chi, Pon, Open Kan, or Closed Kan.</p><div id="openMelds"></div><button class="btn secondary" onclick="addMeld()" id="addMeldBtn" data-i="addMeld">+ Add called meld</button></div><div class="sect" id="concealedStep"><div class="scan-entry" id="scanEntry"><button type="button" class="btn primary" onclick="requestTileScan()" id="scanHandBtn">📷 Scan Hand / 拍照识牌</button><span class="hint" id="scanHint">Camera or image upload · Review tiles before importing.</span><input type="file" id="scanCameraInput" accept="image/*" capture="environment" hidden onchange="handleBrowserTilePhoto(this)"><input type="file" id="scanUploadInput" accept="image/*" hidden onchange="handleBrowserTilePhoto(this)"></div><h3 class="concealed-target" onclick="selectConcealedArea()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcealedArea()}">1 · <span data-i="closedArea">Closed Area / Concealed Tiles</span> <span id="closedCount" class="chip">0 tiles</span></h3><div class="tiles" id="concealedTiles" onclick="if(event.target===this || event.target.closest('.hint'))selectConcealedArea()" title="Click to add tiles"></div><div class="row" style="margin-top:8px"><button class="btn secondary" id="undoConcealed" onclick="undoConcealed()" data-i="undo">Undo last</button><button class="btn secondary" onclick="clearConcealed()" data-i="clearArea">Clear area</button></div></div><div class="sect"><h3>2 · <span data-i="tilePicker">Tile selector</span></h3><div class="row"><span class="chip" data-i="tapHint">Tap tiles to add</span><span id="pickerTarget" class="chip"></span><button type="button" id="tileAppearanceToggle" class="btn secondary" onclick="toggleTileAppearance()" aria-pressed="true">▣ Classic Tiles</button><span class="tile-switch-hint" data-i="switchTilesHint">Click to switch tile styles</span></div><div id="tilePicker"></div></div><div class="sect"><h3>3 · <span data-i="winInfo">Winning tile & declarations</span></h3><div class="fields"><div class="field"><label data-i="winningTile">Winning tile (in closed area)</label><select id="winningTile"></select></div><div class="field"><label data-i="riichi">Riichi</label><select id="riichi"><option value="no">No riichi</option><option value="yes">Riichi</option><option value="double">Double riichi</option></select></div><div class="field"><label data-i="seatWind">Seat wind</label><select id="seatWind"></select></div><div class="field"><label data-i="roundWind">Round wind</label><select id="roundWind"></select></div><div class="field indicator-field"><label data-i="doraIndicators">Dora indicators (e.g. 4m 1z)</label><input id="dora" type="hidden" value=""><div class="indicator-target" id="doraTarget" role="button" tabindex="0" onclick="if(event.target===this||event.target.closest('.indicator-pick-label'))selectIndicatorArea('dora')" onkeydown="if(event.key==='Enter'){selectIndicatorArea('dora')}"><span id="doraPreview" class="indicator-preview"></span><span class="indicator-pick-label" id="doraPickLabel">＋ Select from tile picker</span></div><div class="hint" id="doraCountText">0 / 5</div></div><div class="field indicator-field"><label data-i="uraIndicators">Ura-dora indicators</label><input id="ura" type="hidden" value=""><div class="indicator-target" id="uraTarget" role="button" tabindex="0" onclick="if(event.target===this||event.target.closest('.indicator-pick-label'))selectIndicatorArea('ura')" onkeydown="if(event.key==='Enter'){selectIndicatorArea('ura')}"><span id="uraPreview" class="indicator-preview"></span><span class="indicator-pick-label" id="uraPickLabel">＋ Select from tile picker</span></div><div class="hint" id="uraCountText">0 / 5</div></div><div class="field"><label data-i="redDora">Red fives in hand</label><input id="red" type="number" min="0" max="3" value="0"></div><div class="field"><label data-i="extraHan">Other Yaku Han (advanced)</label><input id="extra" type="number" min="0" max="30" value="0"></div></div><div class="row" style="margin-top:12px"><label class="option"><input id="ippatsu" type="checkbox">Ippatsu (一発)</label><label class="option"><input id="rinshan" type="checkbox">Rinshan (嶺上)</label><label class="option"><input id="haitei" type="checkbox">Haitei / Houtei</label></div><p class="hint info" data-i="regularLimit">Prototype: supports standard hands and seven pairs. Several rare yaku and special circumstances require manual verification.</p></div></div><div class="sect"><h3>4 · <span data-i="settlement">Settlement settings</span></h3><div class="fields"><div class="field"><label data-i="dealer">Winner</label><select id="dealer"><option value="child">Non-dealer</option><option value="dealer">Dealer</option></select></div><div class="field"><label data-i="winMethod">Winning method</label><select id="method"><option value="ron">Ron</option><option value="tsumo">Tsumo</option></select></div><div class="field"><label data-i="honba">Honba counters</label><input id="honba" type="number" min="0" max="99" value="0"></div><div class="field"><label data-i="sticks">Riichi sticks on table</label><input id="sticks" type="number" min="0" max="99" value="0"></div></div><label class="option" style="margin-top:12px"><input id="kiriage" type="checkbox"><span data-i="kiriage">Kiriage Mangan optional rule</span></label></div><div class="sect"><div class="row"><button class="btn" onclick="resetAll()" data-i="reset">↺ Reset all</button></div></div></section><aside class="panel results"><h2 data-i="scoreResult">Score Result</h2><p class="hint" data-i="instant">Updates automatically when inputs change.</p><div id="status" class="status">Ready.</div><div class="metrics"><div class="metric"><b id="metricHan">2</b><span data-i="han">Han</span></div><div class="metric"><b id="metricFu">30</b><span data-i="fu">Fu</span></div><div class="metric"><b id="metricPoints">2,000</b><span data-i="points">Points</span></div></div><div class="big" id="limitLabel">2 Han · 30 Fu</div><h3 data-i="payments">Who pays?</h3><div id="paymentRows"></div><div class="separator"></div><div id="breakdownFrame" class="breakdown-frame"><h3 data-i="breakdown">Calculation breakdown</h3><div id="breakdown"></div></div><p class="hint" id="bonusMessage"></p></aside></div><footer><strong>Credits</strong><div>YouTube: @R2T1A95C_Evernight</div><div>Bilibili: @レム-N01RR3M</div><div>Discord: @R2T1A95C</div><div>Contact me for any glitches or any incorrect calculations!</div><div class="site-url"><a href="https://www.rr2t1ariichiscorelab.com/" target="_blank" rel="noopener noreferrer">https://www.rr2t1ariichiscorelab.com/</a></div></footer></main>
+</style><style>
+
+/* v1.0.23 — nonoverlapping multi-region capture */
+.scan-region-concealed{--scan-region-color:#f4d77d;--scan-region-bg:#806325}
+.scan-region-meld{--scan-region-color:#89d4fc;--scan-region-bg:#245778}
+.scan-region-dora{--scan-region-color:#ff6269;--scan-region-bg:#912c39}
+.scan-region-ura{--scan-region-color:#9c202d;--scan-region-bg:#5a1223}
+.scan-crop-box[class*="scan-region-"]{border-color:var(--scan-region-color);box-shadow:inset 0 0 0 1px #13283c,0 0 11px color-mix(in srgb,var(--scan-region-color) 65%,transparent);z-index:3}
+.scan-crop-box[class*="scan-region-"] .scan-crop-label{background:var(--scan-region-color);color:#101a28;padding:5px 7px;font-size:12px}
+.scan-crop-box[class*="scan-region-"] .scan-handle{background:var(--scan-region-color);border-color:#102536}
+.scan-crop-box.scan-selected-region{z-index:5;box-shadow:0 0 0 2px #f7f7f7,0 0 15px var(--scan-region-color)}
+.scan-crop-box[class*="scan-region-"]::after{background:linear-gradient(90deg,transparent 33%,rgba(255,255,255,.13) 33.3%,transparent 33.6%,transparent 66%,rgba(255,255,255,.13) 66.3%,transparent 66.6%)}
+.scan-region-selector,.scan-settings{border:1px solid #42637c;border-radius:12px;background:#112439;padding:12px;margin:12px 0}
+.scan-region-controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.scan-region-choice{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--scan-region-color);border-radius:9px;padding:9px 11px;cursor:pointer;background:rgba(255,255,255,.035);font-size:13px}
+.scan-legend-concealed{--scan-region-color:#f4d77d}.scan-legend-meld{--scan-region-color:#89d4fc}.scan-legend-dora{--scan-region-color:#ff6269}.scan-legend-ura{--scan-region-color:#9c202d}
+.scan-region-choice input{accent-color:var(--scan-region-color);width:16px;height:16px}
+.scan-region-choice.scan-disabled{opacity:.55;cursor:not-allowed}
+.scan-tip.scan-collision{color:#ff8f8f;font-weight:800}
+.scan-region-previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:14px 0}
+.scan-preview-cell{border:2px solid var(--scan-region-color);border-radius:9px;padding:8px;min-width:0;background:#0d2032}
+.scan-preview-cell[hidden]{display:none}
+.scan-preview-cell b{display:block;font-size:12px;margin-bottom:6px}.scan-preview-cell canvas{display:block;width:100%;max-height:140px;object-fit:contain}
+.scan-setting-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin:8px 0}
+.scan-setting-grid label{display:flex;flex-direction:column;gap:4px;color:#d6e9f7;font-size:12px}.scan-setting-grid select,.scan-setting-grid input,.scan-settings select{width:100%;min-width:0;background:#071927;color:#e4f5ff;border:1px solid #416682;border-radius:8px;padding:9px}
+.scan-settings-checks{display:flex;flex-wrap:wrap;gap:12px}.scan-settings-checks label{display:flex;gap:5px;align-items:center;font-size:13px}
+.scan-results-group{border:1px solid var(--scan-region-color);border-radius:12px;padding:10px;margin:12px 0;background:#0b1c2d}.scan-results-group h3{color:var(--scan-region-color);font-size:14px;margin:0 0 6px}
+.scan-viewport{isolation:isolate}.scan-viewport canvas{z-index:1}.scan-crop-box[class*="scan-region-"]{touch-action:none}
+@media(max-width:650px){.scan-region-choice{padding:6px 7px}.scan-settings{padding:9px}.scan-setting-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main class="shell"><div class="top"><div class="brand"><div class="eyebrow">R2T1A • MAHJONG TOOLS</div><h1 id="heading">R2T1A RIICHI SCORE LAB <span class="reference-note">(Reference only)</span></h1><p class="sub" data-i="subtitle">Hand builder · Fu · Han · Point settlement</p></div><select id="language" class="lang" aria-label="Language"><option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option></select><div class="design-switch" role="group" aria-labelledby="designModeLabel"><label id="designModeLabel">Design</label><div class="design-buttons"><button type="button" class="design-button" data-design-choice="original" aria-pressed="true">Original</button><button type="button" class="design-button" data-design-choice="minimal" aria-pressed="false">Minimal</button><button type="button" class="design-button" data-design-choice="premium" aria-pressed="false">Premium</button></div></div></div><div class="hero"><div><b data-i="preview">RIICHI MAHJONG SCORE CALCULATOR</b><p data-i="previewText">Calculate Fu, Han and Points with quick scoring or a complete tile-based hand builder. Supports English, Chinese and Japanese.</p></div><span class="chip">v1.0.23</span></div><nav class="tabs"><button id="regularTab" class="tab active" onclick="switchTab('regular')">🀄 Regular Calculation</button><button id="fastTab" class="tab" onclick="switchTab('fast')">⚡ Fast Calculation</button></nav><div class="grid"><section class="panel"><div id="fastPage" class="hidden"><h2 data-i="fastTitle">Fast Calculation</h2><p class="hint" data-i="fastHelp">Enter Fu and Han directly, or use the meld-based Fu builder below.</p><div class="fields"><div class="field"><label data-i="han">Han (翻)</label><input id="fHan" type="number" min="0" max="30" value="2"></div><div class="field"><label data-i="fuMode">Fu calculation</label><select id="fFuMode"><option value="manual">Manual Fu</option><option value="builder">Meld builder</option></select></div></div><div id="manualFu" class="sect"><div class="field"><label data-i="fu">Fu (符)</label><select id="fFu"><option value="20">20</option><option value="25">25</option><option value="30" selected>30</option><option value="40">40</option><option value="50">50</option><option value="60">60</option><option value="70">70</option><option value="80">80</option><option value="90">90</option><option value="100">100</option><option value="110">110</option><option value="120">120</option></select></div></div><div id="builderFu" class="hidden"><div class="sect"><div class="field" style="margin-bottom:12px"><label>Hand openness</label><select id="fClosed"><option value="closed">Closed / 门前 / 門前</option><option value="open">Open / 副露 / 鳴き</option></select></div><h3 data-i="meldBuilder">Fu meld builder</h3><label class="option"><input id="fChi" type="checkbox"><span data-i="sevenPairs">Seven pairs (25 Fu)</span></label><div id="fBuilderBody"><div id="fMelds"></div><div class="fields"><div class="field"><label data-i="pair">Pair</label><select id="fPair"></select></div><div class="field"><label data-i="wait">Wait</label><select id="fWait"></select></div></div></div></div></div></div><div id="regularPage"><h2 data-i="regularTitle">Regular Calculation</h2><p class="hint" data-i="regularHelp">Add 13 tiles to your concealed area, plus any called melds. Then choose the winning tile. Each regular hand must contain four melds and one pair.</p><p class="step-order-notice" data-i="stepOrderNotice">⚠ Please complete the steps in order (0 → 4) for accurate calculation.</p><div class="scan-entry" id="scanEntry"><button type="button" class="btn primary" onclick="requestTileScan()" id="scanHandBtn">📷 Scan Hand / 拍照识牌</button><span class="hint" id="scanHint">Camera or image upload · Review tiles before importing.</span><input type="file" id="scanCameraInput" accept="image/*" capture="environment" hidden onchange="handleBrowserTilePhoto(this)"><input type="file" id="scanUploadInput" accept="image/*" hidden onchange="handleBrowserTilePhoto(this)"></div><div class="sect"><h3>0 · <span data-i="openArea">Open Area / Melds</span> <span class="optional-meld-badge" id="optionalMeldBadge">Optional</span></h3><p class="hint" data-i="openHelp">Add 3 or 4 tiles to each meld group. The calculator auto-detects Chi, Pon, Open Kan, or Closed Kan.</p><div id="openMelds"></div><button class="btn secondary" onclick="addMeld()" id="addMeldBtn" data-i="addMeld">+ Add called meld</button></div><div class="sect" id="concealedStep"><h3 class="concealed-target" onclick="selectConcealedArea()" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcealedArea()}">1 · <span data-i="closedArea">Closed Area / Concealed Tiles</span> <span id="closedCount" class="chip">0 tiles</span></h3><div class="tiles" id="concealedTiles" onclick="if(event.target===this || event.target.closest('.hint'))selectConcealedArea()" title="Click to add tiles"></div><div class="row" style="margin-top:8px"><button class="btn secondary" id="undoConcealed" onclick="undoConcealed()" data-i="undo">Undo last</button><button class="btn secondary" onclick="clearConcealed()" data-i="clearArea">Clear area</button></div></div><div class="sect"><h3>2 · <span data-i="tilePicker">Tile selector</span></h3><div class="row"><span class="chip" data-i="tapHint">Tap tiles to add</span><span id="pickerTarget" class="chip"></span><button type="button" id="tileAppearanceToggle" class="btn secondary" onclick="toggleTileAppearance()" aria-pressed="true">▣ Classic Tiles</button><span class="tile-switch-hint" data-i="switchTilesHint">Click to switch tile styles</span></div><div id="tilePicker"></div></div><div class="sect"><h3>3 · <span data-i="winInfo">Winning tile & declarations</span></h3><div class="fields"><div class="field"><label data-i="winningTile">Winning tile (in closed area)</label><select id="winningTile"></select></div><div class="field"><label data-i="riichi">Riichi</label><select id="riichi"><option value="no">No riichi</option><option value="yes">Riichi</option><option value="double">Double riichi</option></select></div><div class="field"><label data-i="seatWind">Seat wind</label><select id="seatWind"></select></div><div class="field"><label data-i="roundWind">Round wind</label><select id="roundWind"></select></div><div class="field indicator-field"><label data-i="doraIndicators">Dora indicators (e.g. 4m 1z)</label><input id="dora" type="hidden" value=""><div class="indicator-target" id="doraTarget" role="button" tabindex="0" onclick="if(event.target===this||event.target.closest('.indicator-pick-label'))selectIndicatorArea('dora')" onkeydown="if(event.key==='Enter'){selectIndicatorArea('dora')}"><span id="doraPreview" class="indicator-preview"></span><span class="indicator-pick-label" id="doraPickLabel">＋ Select from tile picker</span></div><div class="hint" id="doraCountText">0 / 5</div></div><div class="field indicator-field"><label data-i="uraIndicators">Ura-dora indicators</label><input id="ura" type="hidden" value=""><div class="indicator-target" id="uraTarget" role="button" tabindex="0" onclick="if(event.target===this||event.target.closest('.indicator-pick-label'))selectIndicatorArea('ura')" onkeydown="if(event.key==='Enter'){selectIndicatorArea('ura')}"><span id="uraPreview" class="indicator-preview"></span><span class="indicator-pick-label" id="uraPickLabel">＋ Select from tile picker</span></div><div class="hint" id="uraCountText">0 / 5</div></div><div class="field"><label data-i="redDora">Red fives in hand</label><input id="red" type="number" min="0" max="3" value="0"></div><div class="field"><label data-i="extraHan">Other Yaku Han (advanced)</label><input id="extra" type="number" min="0" max="30" value="0"></div></div><div class="row" style="margin-top:12px"><label class="option"><input id="ippatsu" type="checkbox">Ippatsu (一発)</label><label class="option"><input id="rinshan" type="checkbox">Rinshan (嶺上)</label><label class="option"><input id="haitei" type="checkbox">Haitei / Houtei</label></div><p class="hint info" data-i="regularLimit">Prototype: supports standard hands and seven pairs. Several rare yaku and special circumstances require manual verification.</p></div></div><div class="sect"><h3>4 · <span data-i="settlement">Settlement settings</span></h3><div class="fields"><div class="field"><label data-i="dealer">Winner</label><select id="dealer"><option value="child">Non-dealer</option><option value="dealer">Dealer</option></select></div><div class="field"><label data-i="winMethod">Winning method</label><select id="method"><option value="ron">Ron</option><option value="tsumo">Tsumo</option></select></div><div class="field"><label data-i="honba">Honba counters</label><input id="honba" type="number" min="0" max="99" value="0"></div><div class="field"><label data-i="sticks">Riichi sticks on table</label><input id="sticks" type="number" min="0" max="99" value="0"></div></div><label class="option" style="margin-top:12px"><input id="kiriage" type="checkbox"><span data-i="kiriage">Kiriage Mangan optional rule</span></label></div><div class="sect"><div class="row"><button class="btn" onclick="resetAll()" data-i="reset">↺ Reset all</button></div></div></section><aside class="panel results"><h2 data-i="scoreResult">Score Result</h2><p class="hint" data-i="instant">Updates automatically when inputs change.</p><div id="status" class="status">Ready.</div><div class="metrics"><div class="metric"><b id="metricHan">2</b><span data-i="han">Han</span></div><div class="metric"><b id="metricFu">30</b><span data-i="fu">Fu</span></div><div class="metric"><b id="metricPoints">2,000</b><span data-i="points">Points</span></div></div><div class="big" id="limitLabel">2 Han · 30 Fu</div><h3 data-i="payments">Who pays?</h3><div id="paymentRows"></div><div class="separator"></div><div id="breakdownFrame" class="breakdown-frame"><h3 data-i="breakdown">Calculation breakdown</h3><div id="breakdown"></div></div><p class="hint" id="bonusMessage"></p></aside></div><footer><strong>Credits</strong><div>YouTube: @R2T1A95C_Evernight</div><div>Bilibili: @レム-N01RR3M</div><div>Discord: @R2T1A95C</div><div>Contact me for any glitches or any incorrect calculations!</div><div class="site-url"><a href="https://www.rr2t1ariichiscorelab.com/" target="_blank" rel="noopener noreferrer">https://www.rr2t1ariichiscorelab.com/</a></div></footer></main>
 <script>
 const T={en:{subtitle:'Hand builder · Fu · Han · Point settlement',preview:'RIICHI MAHJONG SCORE CALCULATOR',previewText:'Calculate Fu, Han and Points with quick scoring or a complete tile-based hand builder. Supports English, Chinese and Japanese.',fastTitle:'Fast Calculation',fastHelp:'Enter Fu and Han directly, or use the meld-based Fu builder below.',regularTitle:'Regular Calculation',regularHelp:'Put tiles into the concealed area and called melds. Choose the winning tile and game settings to score.',stepOrderNotice:'⚠ Please complete the steps in order (0 → 4) for accurate calculation.',han:'Han (翻)',fu:'Fu (符)',fuMode:'Fu calculation',meldBuilder:'Fu meld builder',sevenPairs:'Seven pairs (25 Fu)',pair:'Pair',wait:'Wait',closedArea:'Closed Area / Concealed Tiles',openArea:'Open Area / Melds',openHelp:'Add Chi, Pon, Kan or concealed Kan here.',undo:'Undo last',clearArea:'Clear area',addMeld:'+ Add meld',tilePicker:'Tile selector',tapHint:'Tap tiles to add',switchTilesHint:'Click to switch tile styles',winInfo:'Winning tile & declarations',winningTile:'Winning tile (in closed area)',riichi:'Riichi',seatWind:'Seat wind',roundWind:'Round wind',doraIndicators:'Dora indicators (e.g. 4m 1z)',uraIndicators:'Ura-dora indicators',redDora:'Red fives in hand',extraHan:'Other Yaku Han (advanced)',regularLimit:'Preview supports common yaku and standard hands / seven pairs. Rare yakuman and special yaku should be verified manually.',settlement:'Settlement settings',dealer:'Winner',winMethod:'Winning method',honba:'Honba counters',sticks:'Riichi sticks on table',kiriage:'Kiriage Mangan optional rule',calculate:'Calculate score',reset:'↺ Reset all',scoreResult:'Score Result',instant:'Updates automatically when inputs change.',points:'Points',payments:'Who pays?',breakdown:'Calculation breakdown'},zh:{subtitle:'牌型搭建 · 符数 · 翻数 · 点数结算',preview:'日式麻将计分计算器',previewText:'支持快速计算与完整手牌计算，自动统计翻数、符数、点数及各家支付金额，并可切换英文、中文和日文。',fastTitle:'快速计算',fastHelp:'直接输入符数和翻数，也可以使用面子符数计算器。',regularTitle:'普通计算',regularHelp:'将牌添加到门前区、副露区，并选择和牌张以及场况。',stepOrderNotice:'⚠ 请务必按照步骤顺序（0 → 4）填写，以确保计算准确。',han:'翻数',fu:'符数',fuMode:'符数计算方式',meldBuilder:'面子符数计算',sevenPairs:'七对子（固定25符）',pair:'雀头',wait:'听牌形式',closedArea:'门前区 / 手牌',openArea:'副露区 / 面子',openHelp:'每个副露组加入3或4张牌，系统会自动识别为吃、碰、明杠或暗杠。',undo:'撤销最后一张',clearArea:'清空区域',addMeld:'+ 添加面子',tilePicker:'选牌区域',tapHint:'点击牌加入',switchTilesHint:'点击按钮可切换牌面样式',winInfo:'和牌张及宣言',winningTile:'和牌张（在门前区中）',riichi:'立直',seatWind:'自风',roundWind:'场风',doraIndicators:'宝牌指示牌（如 4m 1z）',uraIndicators:'里宝牌指示牌',redDora:'手中赤五数量',extraHan:'其他役翻（高级）',regularLimit:'原型支持常见役、标准型与七对子。稀有役满和特殊役请自行核对。',settlement:'结算设置',dealer:'和牌者身份',winMethod:'和牌方式',honba:'本场数',sticks:'立直供托棒数',kiriage:'切上满贯（可选规则）',calculate:'计算点数',reset:'↺ 全部重置',scoreResult:'结算结果',instant:'修改输入后自动更新。',points:'点数',payments:'各家支付',breakdown:'计算明细'},ja:{subtitle:'手牌作成 · 符 · 翻 · 点数精算',preview:'リーチ麻雀点数計算ツール',previewText:'簡易計算と牌入力による通常計算に対応。翻・符・点数と各プレイヤーの支払いを計算し、英語・中国語・日本語に切り替えられます。',fastTitle:'高速計算',fastHelp:'符と翻を直接入力、または面子から符を計算できます。',regularTitle:'通常計算',regularHelp:'門前牌、副露面子、和了牌と場況を入力してください。',stepOrderNotice:'⚠ 正確に計算するため、必ず手順（0 → 4）に沿って入力してください。',han:'翻',fu:'符',fuMode:'符計算方法',meldBuilder:'面子から符計算',sevenPairs:'七対子（25符固定）',pair:'雀頭',wait:'待ち',closedArea:'門前牌 / 手牌',openArea:'副露面子',openHelp:'各面子に3枚または4枚の牌を追加すると、チー・ポン・明槓・暗槓を自動判定します。',undo:'一枚戻す',clearArea:'消去',addMeld:'+ 面子追加',tilePicker:'牌選択',tapHint:'牌をタップして追加',switchTilesHint:'ボタンを押すと牌の表示を切り替えられます',winInfo:'和了牌と宣言',winningTile:'和了牌（門前牌）',riichi:'立直',seatWind:'自風',roundWind:'場風',doraIndicators:'ドラ表示牌（例: 4m 1z）',uraIndicators:'裏ドラ表示牌',redDora:'赤ドラ枚数',extraHan:'その他の役翻（上級）',regularLimit:'試作版は一般的な役と基本形・七対子に対応。珍しい役満や特殊役は別途ご確認ください。',settlement:'精算設定',dealer:'和了者',winMethod:'和了方法',honba:'本場',sticks:'供託リーチ棒',kiriage:'切り上げ満貫',calculate:'点数計算',reset:'↺ 全リセット',scoreResult:'計算結果',instant:'入力に応じて自動更新します。',points:'点数',payments:'支払い',breakdown:'内訳'}};
 const meldTypes=[['seq','Sequence / 顺子 / 順子',0],['os','Open triplet 2–8',2],['cs','Closed triplet 2–8',4],['ot','Open triplet 1/9/honor',4],['ct','Closed triplet 1/9/honor',8],['oks','Open kan 2–8',8],['cks','Closed kan 2–8',16],['okt','Open kan 1/9/honor',16],['ckt','Closed kan 1/9/honor',32]];
@@ -695,7 +724,7 @@ function closeBrowserScan(){closeBrowserCamera();document.getElementById('browse
 function showScanChoice(){
  closeBrowserScan();
  const layer=document.createElement('div');layer.className='scan-dialog';layer.id='browserScanDialog';
- layer.innerHTML=`<div class="scan-panel" role="dialog" aria-modal="true"><h3>${scanText('Scan Mahjong Tiles','拍照识别麻将牌','麻雀牌を写真で認識')}</h3><p class="hint">${scanText('Take a picture with a supported device or choose an image file. For best results, place tiles upright in one horizontal row against a plain background. Recognition is experimental and must be checked.','支持的设备可使用相机，也可上传图片。建议牌面正向、横向排成一行、背景干净。识别仍属于实验功能，必须核对。','カメラ撮影か画像を選択できます。牌を横一列に並べてください。認識は試験機能なので必ず確認してください。')}</p><div class="row"><button class="btn primary" type="button" id="browserScanCamera">${scanText('📷 Take Photo','📷 拍照','📷 撮影')}</button><button class="btn secondary" type="button" id="browserScanUpload">${scanText('📁 Upload Image','📁 上传图片','📁 画像を選択')}</button><button class="btn secondary" type="button" id="browserScanCancel">${scanText('Cancel','取消','キャンセル')}</button></div></div>`;
+ layer.innerHTML=`<div class="scan-panel" role="dialog" aria-modal="true"><h3>${scanText('Scan Mahjong Tiles','拍照识别麻将牌','麻雀牌を写真で認識')}</h3><p class="hint">${scanText('Take a picture with a supported device or choose an image file. Use the colored regions to mark concealed tiles, open melds and indicator tiles. Recognition is experimental; verify results.','支持的设备可使用相机，也可上传图片。请用不同颜色选区标记门前牌、副露和指示牌。识别仍属于实验功能，请核对。','カメラ撮影か画像を選択できます。色別の枠で門前牌・副露・ドラ表示牌を選択します。結果を確認してください。')}</p><div class="row"><button class="btn primary" type="button" id="browserScanCamera">${scanText('📷 Take Photo','📷 拍照','📷 撮影')}</button><button class="btn secondary" type="button" id="browserScanUpload">${scanText('📁 Upload Image','📁 上传图片','📁 画像を選択')}</button><button class="btn secondary" type="button" id="browserScanCancel">${scanText('Cancel','取消','キャンセル')}</button></div></div>`;
  document.body.appendChild(layer);
  document.getElementById('browserScanCamera').onclick=()=>startBrowserCamera();
  document.getElementById('browserScanUpload').onclick=()=>{$('scanUploadInput').click();};
@@ -703,128 +732,170 @@ function showScanChoice(){
 }
 requestTileScan=function(){
  // The native iOS scanner is still available in the Xcode build.
- if(window.webkit?.messageHandlers?.tileScan){window.webkit.messageHandlers.tileScan.postMessage({source:'regular'});return;}
  showScanChoice();
 };
-let browserScanImage=null,browserScanRows=[],scanZoom=1,scanCrop={x:.08,y:.35,w:.84,h:.32};
-let scanPan={x:0,y:0},scanPinchStart=null;
+// v1.0.23 multi-region photo workflow. Coordinates are normalized to the visible preview.
+let browserScanImage=null,browserScanRows=[],scanZoom=1,scanPan={x:0,y:0},scanPinchStart=null;
+const SCAN_REGION_KEYS=['concealed','meld','dora','ura'];
+const SCAN_REGION_LABELS={concealed:['Concealed hand','门前牌','門前牌'],meld:['Open melds','副露','副露'],dora:['Dora indicators','宝牌指示牌','ドラ表示牌'],ura:['Ura-dora indicators','里宝牌指示牌','裏ドラ表示牌']};
+const SCAN_REGION_LIMITS={concealed:14,meld:16,dora:5,ura:5};
+let scanRegions={},scanActiveRegion='concealed',scanFoundBoxes={concealed:[],meld:[],dora:[],ura:[]};
+let scanSettings={riichi:'no',method:'ron',ippatsu:false,rinshan:false,haitei:false,dealer:'child',seatWind:'1',roundWind:'1',winning:'',honba:'0',sticks:'0'};
+function scanLabel(key){const lang=$('language').value;return SCAN_REGION_LABELS[key][lang==='zh'?1:lang==='ja'?2:0];}
 function scanClamp(v,a,b){return Math.max(a,Math.min(b,v));}
-function scanSourceRect(){
- const src=browserScanImage,z=scanZoom,sw=src.width/z,sh=src.height/z;
- return {x:(src.width-sw)*(.5+scanPan.x*.5),y:(src.height-sh)*(.5+scanPan.y*.5),w:sw,h:sh};
+function scanRectCopy(r){return {x:r.x,y:r.y,w:r.w,h:r.h};}
+function scanIntersect(a,b,gap=.006){return a.x < b.x+b.w+gap && a.x+a.w+gap>b.x && a.y<b.y+b.h+gap && a.y+a.h+gap>b.y;}
+function scanRectFits(r,key){if(!r||r.x<0||r.y<0||r.w<.035||r.h<.035||r.x+r.w>1.000001||r.y+r.h>1.000001)return false;return SCAN_REGION_KEYS.every(k=>k===key||!scanRegions[k]?.enabled||!scanRegions[k].rect||!scanIntersect(r,scanRegions[k].rect));}
+function scanCheckAllRects(){return SCAN_REGION_KEYS.every(k=>!scanRegions[k]?.enabled||scanRectFits(scanRegions[k].rect,k));}
+function scanCandidateRect(key){
+ const main=scanRegions.concealed?.rect||{x:.05,y:.45,w:.9,h:.25};
+ const sizes=key==='meld'?[[.42,.19],[.64,.18],[.32,.16]]:[[.33,.13],[.48,.14],[.23,.12]];
+ const yCandidates=[Math.max(.012,main.y-.22),.02,.18,.37,.55,.72,.84];
+ const xCandidates=[.035,.52,.22,.68,.08,.33];
+ for(const [w,h] of sizes)for(const y0 of yCandidates)for(const x0 of xCandidates){const r={x:scanClamp(x0,0,1-w),y:scanClamp(y0,0,1-h),w,h};if(scanRectFits(r,key))return r;}
+ for(let h=.22;h>=.065;h-=.025)for(let w=.63;w>=.16;w-=.065)for(let y=.012;y<=1-h;y+=.035)for(let x=.012;x<=1-w;x+=.04){const r={x,y,w,h};if(scanRectFits(r,key))return r;}
+ return null;
+}
+function scanEnableRegion(key,on){
+ if(key==='concealed')return true;
+ if(key==='ura'&&scanSettings.riichi==='no')return false;
+ if(!on){scanRegions[key]={enabled:false,rect:null};if(scanActiveRegion===key)scanActiveRegion='concealed';scanRenderAllRegionBoxes();return true;}
+ const r=scanCandidateRect(key);if(!r)return false;
+ scanRegions[key]={enabled:true,rect:r};scanActiveRegion=key;scanRenderAllRegionBoxes();return true;
+}
+function scanResetRegions(){
+ scanRegions={concealed:{enabled:true,rect:scanFindRow()||{x:.06,y:.47,w:.86,h:.27}},meld:{enabled:false,rect:null},dora:{enabled:false,rect:null},ura:{enabled:false,rect:null}};
+ scanActiveRegion='concealed';
+ scanFoundBoxes={concealed:[],meld:[],dora:[],ura:[]};browserScanRows=[];
+}
+function scanSourceRect(){const src=browserScanImage,z=scanZoom,sw=src.width/z,sh=src.height/z;return{x:(src.width-sw)*(.5+scanPan.x*.5),y:(src.height-sh)*(.5+scanPan.y*.5),w:sw,h:sh};}
+function scanGetRegionCanvas(key){
+ const base=$('scanPhotoCanvas'),r=scanRegions[key]?.rect;
+ if(!base||!base.width||!r||!scanRegions[key].enabled)return null;
+ const x=Math.round(r.x*base.width),y=Math.round(r.y*base.height),w=Math.max(2,Math.round(r.w*base.width)),h=Math.max(2,Math.round(r.h*base.height));
+ const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d',{willReadFrequently:true}).drawImage(base,x,y,w,h,0,0,w,h);return c;
+}
+function scanGetCropCanvas(){return scanGetRegionCanvas(scanActiveRegion);}
+function scanUpdateRegionPreview(){
+ const container=$('scanRegionPreviews');if(!container)return;
+ for(const key of SCAN_REGION_KEYS){let group=$('scanRegionPreview-'+key),c=$('scanRegionCanvas-'+key);if(!group||!c)continue;
+  const enabled=scanRegions[key]?.enabled;group.hidden=!enabled;if(!enabled)continue;
+  const src=scanGetRegionCanvas(key);if(!src)continue;
+  const scale=Math.min(1,900/Math.max(src.width,src.height));c.width=Math.max(2,Math.round(src.width*scale));c.height=Math.max(2,Math.round(src.height*scale));c.getContext('2d').drawImage(src,0,0,c.width,c.height);
+ }
+}
+function scanRenderAllRegionBoxes(){
+ const frame=$('scanPhotoFrame');if(!frame)return;
+ for(const key of SCAN_REGION_KEYS){let box=$('scanRegionBox-'+key);const region=scanRegions[key];if(!region?.enabled||!region.rect){box?.remove();continue;}
+  if(!box){box=document.createElement('div');box.id='scanRegionBox-'+key;box.className='scan-crop-box scan-region-'+key;box.dataset.regionBox=key;box.setAttribute('role','group');box.setAttribute('aria-label',scanLabel(key));box.innerHTML=`<span class="scan-crop-label"></span>${['nw','n','ne','e','se','s','sw','w'].map(p=>`<span class="scan-handle ${p}" data-corner="${p}"></span>`).join('')}`;frame.append(box);}
+  const r=region.rect;box.style.left=(r.x*100)+'%';box.style.top=(r.y*100)+'%';box.style.width=(r.w*100)+'%';box.style.height=(r.h*100)+'%';box.classList.toggle('scan-selected-region',scanActiveRegion===key);
+  box.querySelector('.scan-crop-label').textContent=scanLabel(key);
+ }
+ scanUpdateRegionPreview();scanUpdateRegionToggles();
 }
 function drawScanPreview(){
  const canvas=$('scanPhotoCanvas');if(!canvas||!browserScanImage)return;
  const src=browserScanImage,r=scanSourceRect();canvas.width=src.width;canvas.height=src.height;
- const ctx=canvas.getContext('2d',{willReadFrequently:true});
- ctx.clearRect(0,0,canvas.width,canvas.height);
- ctx.drawImage(src,r.x,r.y,r.w,r.h,0,0,canvas.width,canvas.height);
- const box=$('scanCropBox');if(box){box.style.left=(scanCrop.x*100)+'%';box.style.top=(scanCrop.y*100)+'%';box.style.width=(scanCrop.w*100)+'%';box.style.height=(scanCrop.h*100)+'%';}
- if($('scanZoomValue'))$('scanZoomValue').textContent=scanZoom.toFixed(1)+'×';
- updateScanCropPreview();
+ const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(src,r.x,r.y,r.w,r.h,0,0,canvas.width,canvas.height);
+ if($('scanZoomValue'))$('scanZoomValue').textContent=scanZoom.toFixed(1)+'×';scanRenderAllRegionBoxes();
 }
-function updateScanCropPreview(){
- const src=$('scanPhotoCanvas'),out=$('scanCropLiveCanvas');if(!src||!out||!src.width)return;
- const sx=scanCrop.x*src.width,sy=scanCrop.y*src.height,sw=scanCrop.w*src.width,sh=scanCrop.h*src.height;
- const scale=Math.min(1,950/Math.max(sw,sh));out.width=Math.max(2,Math.round(sw*scale));out.height=Math.max(2,Math.round(sh*scale));
- out.getContext('2d',{willReadFrequently:true}).drawImage(src,sx,sy,sw,sh,0,0,out.width,out.height);
-}
-function setScanZoom(v){
- scanZoom=scanClamp(Math.round(v*10)/10,1,6);
- if(scanZoom===1)scanPan={x:0,y:0};
- if($('scanZoomRange'))$('scanZoomRange').value=String(scanZoom);
- drawScanPreview();
-}
+function setScanZoom(v){scanZoom=scanClamp(Math.round(v*10)/10,1,6);if(scanZoom===1)scanPan={x:0,y:0};if($('scanZoomRange'))$('scanZoomRange').value=String(scanZoom);drawScanPreview();}
 function scanFindRow(){
- // Search locally for the bright tile faces. Always allow the user to correct the suggestion.
  const src=browserScanImage;if(!src)return null;
  const k=Math.min(1,520/src.width,400/src.height),w=Math.max(1,Math.round(src.width*k)),h=Math.max(1,Math.round(src.height*k));
  const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h;
- const context=tmp.getContext('2d',{willReadFrequently:true});context.drawImage(src,0,0,w,h);
- const p=context.getImageData(0,0,w,h).data,white=new Uint8Array(w*h),rows=new Float32Array(h);
- for(let y=0;y<h;y++)for(let x=0;x<w;x++){
-  const i=(y*w+x)*4,r=p[i],g=p[i+1],b=p[i+2],hi=Math.max(r,g,b),lo=Math.min(r,g,b);
-  if((r+g+b)/3>153 && hi-lo<88 && lo>112){white[y*w+x]=1;rows[y]++;}
- }
- const radius=Math.max(2,Math.round(h*.009));const smoothed=new Float32Array(h);
- for(let y=0;y<h;y++){let sum=0;for(let t=Math.max(0,y-radius);t<=Math.min(h-1,y+radius);t++)sum+=rows[t];smoothed[y]=sum/(2*radius+1);}
- const max=Math.max(...smoothed);if(max<w*.09)return null;
- const th=Math.max(w*.055,max*.28),bands=[];let lo=-1;
- for(let y=0;y<=h;y++){
-  if(y<h&&smoothed[y]>=th){if(lo<0)lo=y;}
-  else if(lo>=0){const hi=y;let sum=0;for(let j=lo;j<hi;j++)sum+=smoothed[j];if(hi-lo>=h*.018)bands.push({lo,hi,sum});lo=-1;}
- }
- if(!bands.length)return null;
- // Tile faces are usually more substantial than thin white background highlights.
- bands.sort((a,b)=>b.sum-a.sum);
+ const ctx=tmp.getContext('2d',{willReadFrequently:true});ctx.drawImage(src,0,0,w,h);
+ const p=ctx.getImageData(0,0,w,h).data,white=new Uint8Array(w*h),rows=new Float32Array(h);
+ for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=(y*w+x)*4,r=p[i],g=p[i+1],b=p[i+2],hi=Math.max(r,g,b),lo=Math.min(r,g,b);if((r+g+b)/3>153&&hi-lo<88&&lo>112){white[y*w+x]=1;rows[y]++;}}
+ const radius=Math.max(2,Math.round(h*.009)),smooth=new Float32Array(h);
+ for(let y=0;y<h;y++){let sum=0;for(let j=Math.max(0,y-radius);j<=Math.min(h-1,y+radius);j++)sum+=rows[j];smooth[y]=sum/(2*radius+1);}
+ const peak=Math.max(...smooth);if(peak<w*.09)return null;const th=Math.max(w*.055,peak*.28),bands=[];let lo=-1;
+ for(let y=0;y<=h;y++){if(y<h&&smooth[y]>=th){if(lo<0)lo=y;}else if(lo>=0){let sum=0;for(let j=lo;j<y;j++)sum+=smooth[j];if(y-lo>=h*.018)bands.push({lo,hi:y,sum});lo=-1;}}
+ if(!bands.length)return null;bands.sort((a,b)=>b.sum-a.sum);
  const band=bands[0],Y0=Math.max(0,band.lo-3),Y1=Math.min(h,band.hi+3),cols=new Float32Array(w);
  for(let x=0;x<w;x++)for(let y=Y0;y<Y1;y++)cols[x]+=white[y*w+x];
- const maxc=Math.max(...cols),xx=[];
- for(let x=0;x<w;x++)if(cols[x]>=Math.max((Y1-Y0)*.16,maxc*.28))xx.push(x);
+ const max=Math.max(...cols),xx=[];for(let x=0;x<w;x++)if(cols[x]>=Math.max((Y1-Y0)*.16,max*.28))xx.push(x);
  if(xx.length<Math.max(12,w*.1))return null;
- const left=xx[0],right=xx[xx.length-1];
- // Add a modest border so white tile faces remain fully visible.
- const padX=Math.max(5,(right-left)*.012),padY=Math.max(3,(Y1-Y0)*.06);
- return {x:scanClamp((left-padX)/w,0,.96),y:scanClamp((Y0-padY)/h,0,.96),w:Math.min(1,(right-left+2*padX)/w),h:Math.min(1,(Y1-Y0+2*padY)/h)};
+ const left=xx[0],right=xx[xx.length-1],padX=Math.max(5,(right-left)*.012),padY=Math.max(3,(Y1-Y0)*.06);
+ const r={x:scanClamp((left-padX)/w,0,.96),y:scanClamp((Y0-padY)/h,0,.96),w:Math.min(1,(right-left+2*padX)/w),h:Math.min(1,(Y1-Y0+2*padY)/h)};
+ r.w=Math.min(r.w,1-r.x);r.h=Math.min(r.h,1-r.y);return r;
 }
 function scanAutoFrame(){
- scanZoom=1;scanPan={x:0,y:0};
- scanCrop=scanFindRow()||{x:.06,y:.49,w:.88,h:.26};
- scanCrop.w=Math.min(scanCrop.w,1-scanCrop.x);scanCrop.h=Math.min(scanCrop.h,1-scanCrop.y);
- drawScanPreview();if($('scanZoomRange'))$('scanZoomRange').value='1';
+ const suggested=scanFindRow();if(!suggested)return;
+ const prev=scanRegions.concealed.rect;scanRegions.concealed.rect=suggested;
+ if(!scanRectFits(suggested,'concealed'))scanRegions.concealed.rect=prev;
+ scanActiveRegion='concealed';drawScanPreview();
 }
 function activateScanCrop(){
- const frame=$('scanPhotoFrame'),box=$('scanCropBox');if(!frame||!box)return;
+ const frame=$('scanPhotoFrame');if(!frame)return;
  let drag=null,panDrag=null;
- box.addEventListener('pointerdown',e=>{
-  if(e.button!==0&&e.pointerType==='mouse')return;
-  const rect=frame.getBoundingClientRect(),mode=e.target.dataset.corner||'move';
-  drag={id:e.pointerId,mode,startX:e.clientX,startY:e.clientY,base:{...scanCrop},width:rect.width,height:rect.height};
-  box.setPointerCapture(e.pointerId);e.preventDefault();
- });
- box.addEventListener('pointermove',e=>{
-  if(!drag||drag.id!==e.pointerId)return;
-  const dx=(e.clientX-drag.startX)/drag.width,dy=(e.clientY-drag.startY)/drag.height,b=drag.base;
-  let {x,y,w,h}=b;const minX=.035,minY=.035;
-  if(drag.mode==='move'){x=scanClamp(b.x+dx,0,1-w);y=scanClamp(b.y+dy,0,1-h);}
-  else{
-   if(drag.mode.includes('w')){x=scanClamp(b.x+dx,0,b.x+b.w-minX);w=b.x+b.w-x;}
-   if(drag.mode.includes('e'))w=scanClamp(b.w+dx,minX,1-b.x);
-   if(drag.mode.includes('n')){y=scanClamp(b.y+dy,0,b.y+b.h-minY);h=b.y+b.h-y;}
-   if(drag.mode.includes('s'))h=scanClamp(b.h+dy,minY,1-b.y);
-  }
-  scanCrop={x,y,w,h};drawScanPreview();e.preventDefault();
- });
- const stop=e=>{if(drag?.id===e.pointerId)drag=null;};box.addEventListener('pointerup',stop);box.addEventListener('pointercancel',stop);
  frame.addEventListener('pointerdown',e=>{
-  if(e.target.closest('.scan-crop-box')||e.button!==0)return;
-  panDrag={id:e.pointerId,sx:e.clientX,sy:e.clientY,base:{...scanPan},r:frame.getBoundingClientRect()};
-  frame.setPointerCapture(e.pointerId);
+  const box=e.target.closest('[data-region-box]');
+  if(box){if(e.button!==0&&e.pointerType==='mouse')return;const key=box.dataset.regionBox,mode=e.target.dataset.corner||'move',r=frame.getBoundingClientRect();scanActiveRegion=key;
+   drag={id:e.pointerId,key,mode,sx:e.clientX,sy:e.clientY,base:scanRectCopy(scanRegions[key].rect),w:r.width,h:r.height};
+   box.setPointerCapture(e.pointerId);box.classList.add('scan-selected-region');e.preventDefault();drawScanPreview();return;}
+  if(e.button!==0)return;panDrag={id:e.pointerId,sx:e.clientX,sy:e.clientY,base:{...scanPan},r:frame.getBoundingClientRect()};frame.setPointerCapture(e.pointerId);
  });
  frame.addEventListener('pointermove',e=>{
-  if(!panDrag||e.pointerId!==panDrag.id||scanZoom<=1)return;
-  const factor=2/(1-1/scanZoom);
-  scanPan={x:scanClamp(panDrag.base.x-(e.clientX-panDrag.sx)/panDrag.r.width*factor,-1,1),y:scanClamp(panDrag.base.y-(e.clientY-panDrag.sy)/panDrag.r.height*factor,-1,1)};
-  drawScanPreview();e.preventDefault();
+  if(drag&&drag.id===e.pointerId){const dx=(e.clientX-drag.sx)/drag.w,dy=(e.clientY-drag.sy)/drag.h,b=drag.base;
+   let{x,y,w,h}=b;const min=.038;
+   if(drag.mode==='move'){x=scanClamp(b.x+dx,0,1-w);y=scanClamp(b.y+dy,0,1-h);}
+   else{if(drag.mode.includes('w')){x=scanClamp(b.x+dx,0,b.x+b.w-min);w=b.x+b.w-x;}
+    if(drag.mode.includes('e'))w=scanClamp(b.w+dx,min,1-b.x);
+    if(drag.mode.includes('n')){y=scanClamp(b.y+dy,0,b.y+b.h-min);h=b.y+b.h-y;}
+    if(drag.mode.includes('s'))h=scanClamp(b.h+dy,min,1-b.y);}
+   const proposed={x,y,w,h};
+   if(scanRectFits(proposed,drag.key)){scanRegions[drag.key].rect=proposed;drawScanPreview();$('scanOverlapNote')?.classList.remove('scan-collision');}
+   else $('scanOverlapNote')?.classList.add('scan-collision');
+   e.preventDefault();return;
+  }
+  if(panDrag?.id===e.pointerId&&scanZoom>1){const factor=2/(1-1/scanZoom);scanPan={x:scanClamp(panDrag.base.x-(e.clientX-panDrag.sx)/panDrag.r.width*factor,-1,1),y:scanClamp(panDrag.base.y-(e.clientY-panDrag.sy)/panDrag.r.height*factor,-1,1)};drawScanPreview();e.preventDefault();}
  });
- frame.addEventListener('pointerup',()=>{panDrag=null;});frame.addEventListener('pointercancel',()=>{panDrag=null;});
+ const stop=e=>{if(drag?.id===e.pointerId)drag=null;if(panDrag?.id===e.pointerId)panDrag=null;};
+ frame.addEventListener('pointerup',stop);frame.addEventListener('pointercancel',stop);
  frame.addEventListener('wheel',e=>{e.preventDefault();setScanZoom(scanZoom+(e.deltaY<0?.2:-.2));},{passive:false});
  frame.addEventListener('dblclick',e=>{e.preventDefault();setScanZoom(scanZoom<2?2:1);});
- frame.addEventListener('touchstart',e=>{if(e.touches.length===2){
-  scanPinchStart={dist:Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),zoom:scanZoom};
- }},{passive:true});
- frame.addEventListener('touchmove',e=>{if(e.touches.length===2&&scanPinchStart){
-  const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
-  if(scanPinchStart.dist>0)setScanZoom(scanPinchStart.zoom*d/scanPinchStart.dist);e.preventDefault();
- }},{passive:false});
+ frame.addEventListener('touchstart',e=>{if(e.touches.length===2)scanPinchStart={dist:Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),zoom:scanZoom};},{passive:true});
+ frame.addEventListener('touchmove',e=>{if(e.touches.length===2&&scanPinchStart){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(scanPinchStart.dist>0)setScanZoom(scanPinchStart.zoom*d/scanPinchStart.dist);e.preventDefault();}},{passive:false});
  frame.addEventListener('touchend',e=>{if(e.touches.length<2)scanPinchStart=null;});
 }
+function scanReadSettings(){
+ for(const id of ['riichi','method','dealer','seatWind','roundWind','honba','sticks']){const el=$('scanSetting-'+id);if(el)scanSettings[id]=el.value;}
+ for(const id of ['ippatsu','rinshan','haitei']){const el=$('scanSetting-'+id);if(el)scanSettings[id]=el.checked;}
+ if(scanSettings.riichi==='no'&&scanRegions.ura?.enabled)scanEnableRegion('ura',false);
+ scanUpdateRegionToggles();
+}
+function scanUpdateRegionToggles(){
+ for(const key of SCAN_REGION_KEYS.filter(k=>k!=='concealed')){const el=$('scanToggle-'+key);if(!el)continue;
+  el.checked=Boolean(scanRegions[key]?.enabled);if(key==='ura'){el.disabled=scanSettings.riichi==='no';el.closest('label')?.classList.toggle('scan-disabled',el.disabled);}
+ }
+ const note=$('scanOverlapNote');if(note)note.textContent=scanText('Regions cannot overlap. Drag a frame or its handles to adjust.','所有框都不能重合。拖动框或手柄调整位置。','枠は重ねられません。ドラッグして調整してください。');
+}
+function scanSettingsUI(){return `<div class="scan-settings">
+ <h3>${scanText('Winning conditions','和牌及宣言设置','和了・宣言設定')}</h3>
+ <div class="scan-setting-grid"><label>${scanText('Riichi','立直','立直')}<select id="scanSetting-riichi"><option value="no">${scanText('No riichi','未立直','立直なし')}</option><option value="yes">${scanText('Riichi','立直','立直')}</option><option value="double">${scanText('Double Riichi','双立直','ダブル立直')}</option></select></label>
+ <label>${scanText('Win method','和牌方式','和了方法')}<select id="scanSetting-method"><option value="ron">${scanText('Ron','荣和','ロン')}</option><option value="tsumo">${scanText('Tsumo','自摸','ツモ')}</option></select></label>
+ <label>${scanText('Winner','和牌者','和了者')}<select id="scanSetting-dealer"><option value="child">${scanText('Non-dealer','闲家','子')}</option><option value="dealer">${scanText('Dealer','庄家','親')}</option></select></label>
+ <label>${scanText('Seat wind','自风','自風')}<select id="scanSetting-seatWind">${[1,2,3,4].map((v,i)=>`<option value="${v}">${['East','South','West','North'][i]}</option>`).join('')}</select></label>
+ <label>${scanText('Round wind','场风','場風')}<select id="scanSetting-roundWind">${[1,2,3,4].map((v,i)=>`<option value="${v}">${['East','South','West','North'][i]}</option>`).join('')}</select></label>
+ <label>${scanText('Honba','本场','本場')}<input type="number" min="0" max="99" id="scanSetting-honba"></label>
+ <label>${scanText('Riichi sticks','立直棒','供託')}<input type="number" min="0" max="99" id="scanSetting-sticks"></label></div>
+ <div class="scan-settings-checks"><label><input type="checkbox" id="scanSetting-ippatsu">${scanText('Ippatsu','一发','一発')}</label><label><input type="checkbox" id="scanSetting-haitei">${scanText('Haitei / Houtei','海底 / 河底','海底 / 河底')}</label><label><input type="checkbox" id="scanSetting-rinshan">${scanText('Rinshan Kaihou','岭上开花','嶺上開花')}</label></div>
+ <p class="scan-tip">${scanText('After recognition, select the winning tile from the detected concealed tiles.','识别完成后，可从门前识别结果中选择和牌张。','検出した門前牌から和了牌を選択できます。')}</p>
+ </div>`;}
+function scanSettingsMount(){for(const id of ['riichi','method','dealer','seatWind','roundWind','honba','sticks']){$('scanSetting-'+id).value=scanSettings[id];$('scanSetting-'+id).addEventListener('change',scanReadSettings);}
+ for(const id of ['ippatsu','haitei','rinshan']){$('scanSetting-'+id).checked=scanSettings[id];$('scanSetting-'+id).addEventListener('change',scanReadSettings);}}
+function scanSelectorUI(){return `<div class="scan-region-selector"><b>${scanText('Photo regions (all non-overlapping)','照片区域（所有框均不得重合）','写真範囲（重複不可）')}</b><div class="scan-region-controls">
+ <span class="scan-region-choice scan-legend-concealed">${scanText('Hand (required)','门前牌（必选）','門前牌（必須）')}</span>
+ ${['meld','dora','ura'].map(key=>`<label class="scan-region-choice scan-legend-${key}"><input id="scanToggle-${key}" type="checkbox">${scanLabel(key)}</label>`).join('')}</div><p id="scanOverlapNote" class="scan-tip" role="status"></p></div>`;}
+function scanMountRegionToggles(){for(const key of ['meld','dora','ura']){const el=$('scanToggle-'+key);el.checked=Boolean(scanRegions[key].enabled);el.addEventListener('change',()=>{const checked=el.checked;scanReadSettings();const ok=scanEnableRegion(key,checked);if(!ok){el.checked=false;alert(scanText('No free space for this region. Shrink or move other boxes first.','没有足够空间放置这个框。请先移动或缩小其他框。','枠を置ける空間がありません。'));}});}scanUpdateRegionToggles();}
+
 async function startBrowserCamera(){
  if(!navigator.mediaDevices?.getUserMedia){$('scanCameraInput').click();return;}
  try{
   closeBrowserCamera();scanCameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}},audio:false});
   const panel=$('browserScanDialog')?.querySelector('.scan-panel');if(!panel){closeBrowserCamera();return;}
-  panel.innerHTML=`<h3>${scanText('Take Photo','拍照','撮影')}</h3><p class="hint">${scanText('Zoom before shooting. After capture, drag the highlighted crop frame to include only the face-up tiles.','拍摄前可以缩放；拍摄后拖动高亮裁剪框，只框住正面朝上的麻将牌。','撮影前に拡大・縮小、撮影後に牌の部分を枠で囲ってください。')}</p><div style="overflow:hidden;border-radius:10px;background:#030a10"><video class="scan-camera-video" id="scanLiveCamera" autoplay playsinline muted></video></div><div class="scan-zoom-line"><button type="button" class="btn secondary" id="cameraZoomMinus">−</button><input type="range" id="cameraZoom" min="1" max="3" step="0.1" value="1" aria-label="Camera zoom"><button type="button" class="btn secondary" id="cameraZoomPlus">+</button><span id="cameraZoomValue">1.0×</span></div><div class="row"><button type="button" class="btn primary" id="scanCapture">${scanText('📷 Capture','📷 拍摄','📷 撮影')}</button><button type="button" class="btn secondary" id="cameraUpload">${scanText('Upload instead','改为上传','アップロード')}</button><button type="button" class="btn secondary" id="cameraCancel">${scanText('Cancel','取消','キャンセル')}</button></div>`;
+  panel.innerHTML=`<h3>${scanText('Take Photo','拍照','撮影')}</h3><p class="hint">${scanText('Zoom before shooting. After capture, mark each region in a separate non-overlapping frame.','拍摄前可以缩放；拍摄后可用互不重叠的选区分别框选门前、副露、宝牌。','撮影前に拡大・縮小、撮影後に牌の部分を枠で囲ってください。')}</p><div style="overflow:hidden;border-radius:10px;background:#030a10"><video class="scan-camera-video" id="scanLiveCamera" autoplay playsinline muted></video></div><div class="scan-zoom-line"><button type="button" class="btn secondary" id="cameraZoomMinus">−</button><input type="range" id="cameraZoom" min="1" max="3" step="0.1" value="1" aria-label="Camera zoom"><button type="button" class="btn secondary" id="cameraZoomPlus">+</button><span id="cameraZoomValue">1.0×</span></div><div class="row"><button type="button" class="btn primary" id="scanCapture">${scanText('📷 Capture','📷 拍摄','📷 撮影')}</button><button type="button" class="btn secondary" id="cameraUpload">${scanText('Upload instead','改为上传','アップロード')}</button><button type="button" class="btn secondary" id="cameraCancel">${scanText('Cancel','取消','キャンセル')}</button></div>`;
   const video=$('scanLiveCamera');video.srcObject=scanCameraStream;await video.play();
   const track=scanCameraStream.getVideoTracks()[0],cap=track.getCapabilities?.(),hardwareZoom=cap?.zoom;
   if(hardwareZoom){$('cameraZoom').min=String(hardwareZoom.min);$('cameraZoom').max=String(Math.min(hardwareZoom.max,5));$('cameraZoom').step=String(hardwareZoom.step||.1);$('cameraZoom').value=String(Math.max(hardwareZoom.min,1));}
@@ -862,26 +933,28 @@ async function handleBrowserTilePhoto(input){
 }
 function showBrowserScanReview(){
  let panel=$('browserScanDialog')?.querySelector('.scan-panel');if(!panel){showScanChoice();panel=$('browserScanDialog').querySelector('.scan-panel');}
- scanZoom=1;scanPan={x:0,y:0};
- panel.innerHTML=`<h3>${scanText('Crop and zoom the photo','裁剪并放大照片','写真の切り抜きと拡大')}</h3><p class="scan-tip">${scanText('Drag the GOLD frame over the face-up tile row. Drag the 8 handles to resize it. Use + / − / the slider / mouse wheel / pinch to zoom the photo. Drag outside the frame to pan when zoomed.','把金色框拖到正面朝上的麻将牌上。拖动八个手柄调整边界。使用 +、−、滑块、鼠标滚轮或双指缩放；放大后在框外拖动可平移图片。','金色の枠を牌の列に重ね、8つのハンドルで大きさを調整してください。+・−・スライダー・ピンチで拡大できます。')}</p><div class="scan-zoom-line"><button class="btn secondary" type="button" id="scanZoomMinus">−</button><input type="range" id="scanZoomRange" aria-label="Image zoom" min="1" max="6" step="0.1" value="1"><button class="btn secondary" type="button" id="scanZoomPlus">+</button><b id="scanZoomValue">1.0×</b><button class="btn secondary" type="button" id="scanAutoFind">${scanText('Auto-find tiles','自动定位牌区','牌を自動検出')}</button><button class="btn secondary" type="button" id="scanCropReset">${scanText('Reset view','重置视图','ビューをリセット')}</button></div><div class="scan-viewport" id="scanPhotoFrame" aria-label="Interactive cropping and zooming"><canvas id="scanPhotoCanvas" aria-label="Photo for cropping"></canvas><div class="scan-crop-box" id="scanCropBox" role="group" aria-label="Drag to crop the tiles"><span class="scan-crop-label">${scanText('CROP AREA','裁剪区域','切り抜き範囲')}</span>${['nw','n','ne','e','se','s','sw','w'].map(p=>`<span class="scan-handle ${p}" data-corner="${p}"></span>`).join('')}</div></div><div class="scan-live-crop"><b>${scanText('LIVE CROP PREVIEW — only this image will be scanned','实时裁剪预览 — 只识别这里显示的图片','切り抜きプレビュー')}</b><canvas id="scanCropLiveCanvas" aria-label="Live crop preview"></canvas><span class="scan-tip">${scanText('If this strip contains green table or orange edges, adjust the gold frame before recognizing.','如果这条预览里还有绿色桌布或橙色边缘，请先收紧上面的金色框。','背景が入る場合は枠を調整してください。')}</span></div><p class="scan-tip">${scanText('AI detects each tile by its actual position (maximum 14). Internet is required to load the recognition model.','AI 根据每张牌的实际位置识别（最多14张）。首次加载识别模型需要联网。','AIが各牌の位置から個別に認識します（最大14枚）。モデルの読み込みにはインターネットが必要です。')}</p><div class="row" style="margin-top:12px"><button class="btn primary" id="scanRecognizeBtn">${scanText('Recognize cropped tiles','识别框内麻将牌','枠内の牌を認識')}</button><button class="btn secondary" id="scanChooseOther">${scanText('Choose another photo','重新选择照片','別の画像を選択')}</button><button class="btn secondary" id="scanClose">${scanText('Close','关闭','閉じる')}</button></div><div id="scanProposals"></div>`;
- scanAutoFrame();activateScanCrop();
+ scanZoom=1;scanPan={x:0,y:0};scanResetRegions();
+ // Preserve the site's current winning controls as the initial defaults.
+ scanSettings={riichi:$('riichi').value||'no',method:$('method').value||'ron',ippatsu:$('ippatsu').checked,rinshan:$('rinshan').checked,haitei:$('haitei').checked,dealer:$('dealer').value||'child',seatWind:$('seatWind').value||'1',roundWind:$('roundWind').value||'1',winning:'',honba:$('honba').value||'0',sticks:$('sticks').value||'0'};
+ panel.innerHTML=`<h3>${scanText('Scan regions and winning information','拍照选区与和牌信息','写真の範囲と和了条件')}</h3>
+ <p class="scan-tip">${scanText('First select which regions are present. Each colored box is independent; ALL boxes are forbidden from overlapping. Use the handles to resize. AI detects individual tile positions INSIDE each region.','勾选照片中存在的区域，各彩色框彼此独立，所有框严禁重合。拖动边框手柄调整大小。AI 只识别相应框中的独立牌。','必要な範囲を選択してください。各色の枠は重ねられません。枠内の牌のみを個別検出します。')}</p>
+ ${scanSelectorUI()}
+ <div class="scan-zoom-line"><button class="btn secondary" id="scanZoomMinus" type="button">−</button><input type="range" id="scanZoomRange" aria-label="Image zoom" min="1" max="6" step="0.1" value="1"><button class="btn secondary" id="scanZoomPlus" type="button">+</button><b id="scanZoomValue">1.0×</b><button class="btn secondary" id="scanAutoFind" type="button">${scanText('Auto-find hand','自动定位门前区','門前牌を自動検出')}</button><button class="btn secondary" id="scanCropReset" type="button">${scanText('Reset view','重置图片','表示リセット')}</button></div>
+ <div id="scanPhotoFrame" class="scan-viewport" aria-label="Four independent non-overlapping crop regions"><canvas id="scanPhotoCanvas"></canvas></div>
+ <div id="scanRegionPreviews" class="scan-region-previews">${SCAN_REGION_KEYS.map(k=>`<div class="scan-preview-cell scan-legend-${k}" id="scanRegionPreview-${k}" hidden><b>${scanLabel(k)}</b><canvas id="scanRegionCanvas-${k}"></canvas></div>`).join('')}</div>
+ ${scanSettingsUI()}
+ <div class="row" style="margin-top:12px"><button class="btn primary" id="scanRecognizeBtn" type="button">${scanText('Recognize selected regions','识别已勾选区域','選択範囲を認識')}</button><button class="btn secondary" id="scanChooseOther" type="button">${scanText('Choose another photo','重新选择图片','別の写真')}</button><button class="btn secondary" id="scanClose" type="button">${scanText('Close','关闭','閉じる')}</button></div><div id="scanProposals"></div>`;
+ scanSettingsMount();scanMountRegionToggles();activateScanCrop();drawScanPreview();
  $('scanZoomRange').oninput=e=>setScanZoom(Number(e.target.value));
  $('scanZoomMinus').onclick=()=>setScanZoom(scanZoom-.2);
  $('scanZoomPlus').onclick=()=>setScanZoom(scanZoom+.2);
  $('scanAutoFind').onclick=scanAutoFrame;
- $('scanCropReset').onclick=()=>{scanZoom=1;scanPan={x:0,y:0};scanCrop={x:.05,y:.05,w:.9,h:.9};drawScanPreview();$('scanZoomRange').value='1';};
+ $('scanCropReset').onclick=()=>{scanZoom=1;scanPan={x:0,y:0};drawScanPreview();};
  $('scanRecognizeBtn').onclick=()=>recognizeBrowserTiles();
- $('scanChooseOther').onclick=showScanChoice;
- $('scanClose').onclick=closeBrowserScan;
+ $('scanChooseOther').onclick=showScanChoice;$('scanClose').onclick=closeBrowserScan;
 }
-function scanGetCropCanvas(){
- const src=$('scanPhotoCanvas');if(!src||!src.width)return null;
- const x=Math.round(scanCrop.x*src.width),y=Math.round(scanCrop.y*src.height),w=Math.max(2,Math.round(scanCrop.w*src.width)),h=Math.max(2,Math.round(scanCrop.h*src.height));
- const c=document.createElement('canvas');c.width=w;c.height=h;
- c.getContext('2d',{willReadFrequently:true}).drawImage(src,x,y,w,h,0,0,w,h);
- return c;
-}
-/* v1.0.22: real object-detection AI. MIT model: nikmomo/Mahjong-YOLO;
+
+/* v1.0.23: real object-detection AI. MIT model: nikmomo/Mahjong-YOLO;
    ONNX Runtime Web MIT. Unlike v1.0.19, no equal-width tile slicing is used. */
 const scanOnnxModelSources=[
  'https://cdn.jsdelivr.net/gh/nikmomo/Mahjong-YOLO@main/models/nano/mahjong-yolon-best.onnx',
@@ -895,7 +968,7 @@ const scanExpectedSourceLabels=['1m','1p','1s','1z','2m','2p','2s','2z',
 '3m','3p','3s','3z','4m','4p','4s','4z','5m','5p','5s','5z',
 '6m','6p','6s','6z','7m','7p','7s','7z','8m','8p','8s',
 '9m','9p','9s','UNKNOWN','0m','0p','0s'];
-let scanOrtLoad=null,scanAIDetectorPromise=null,scanFoundBoxes=[];
+let scanOrtLoad=null,scanAIDetectorPromise=null;
 let scanModelClassNames=[],scanClassNamesVerified=false;
 // Minimal Protocol Buffers reader for ONNX ModelProto.metadata_props (field 14).
 // Reading these entries avoids guessing which tile is class 0, class 1, etc.
@@ -1104,39 +1177,36 @@ function scanRenderBoxes(photo,boxes,container){
  wrap.append(c);container.append(wrap);
 }
 async function recognizeBrowserTiles(){
- const root=$('scanProposals');root.innerHTML='';
- const cropped=scanGetCropCanvas();if(!cropped||cropped.width<30||cropped.height<20)return;
+ scanReadSettings();const root=$('scanProposals');root.innerHTML='';
+ if(!scanCheckAllRects()){root.textContent=scanText('Frames overlap or are out of bounds. Move them apart first.','有框重叠或超出图片，请先调整。','枠の重複または範囲外です。');return;}
+ const regions=SCAN_REGION_KEYS.filter(k=>scanRegions[k]?.enabled);
  const btn=$('scanRecognizeBtn');if(btn)btn.disabled=true;
- root.innerHTML=`<div class="scan-review-warning">${scanText('Loading AI detector (requires internet)...','正在加载 AI 识别模型（需要联网）……','AIモデルを読み込んでいます（ネット接続が必要）…')}</div>`;
+ root.innerHTML=`<div class="scan-review-warning">${scanText('Loading AI detector. Photos remain on this device.','正在加载 AI 模型；照片只在设备端处理。','AIモデルを読み込みます。')}</div>`;
  try{
-  const session=await scanLoadAIDetector();
-  root.textContent=scanText('Detecting each tile by position...','AI 正在按实际位置检测每张牌……','AIが各牌の位置を検出しています…');
-  const prep=scanCanvasForAI(cropped,640);
-  const inputName=session.inputNames[0];
-  const output=await session.run({[inputName]:new window.ort.Tensor('float32',prep.data,[1,3,640,640])});
-  const first=output[session.outputNames[0]];
-  const boxes=scanDecodeDetections(first,prep,cropped.width,cropped.height);
-  scanFoundBoxes=boxes;
-  if(boxes.length===0){
-   root.innerHTML=`<div class="scan-review-warning">${scanText('The AI did not find any face-up tiles. Crop closer, improve lighting, then retry. It will NOT create fake tiles by dividing the image.','AI 没有检测到正面麻将牌。请收紧裁剪框、改善光线后重试；不会再强行平均切出错误牌。','AIが牌を検出できませんでした。範囲や明るさを変えて再試行してください。')}</div>`;
-   return;
+  const session=await scanLoadAIDetector();browserScanRows=[];scanFoundBoxes={concealed:[],meld:[],dora:[],ura:[]};
+  for(const region of regions){
+   const crop=scanGetRegionCanvas(region);if(!crop||crop.width<22||crop.height<18)throw new Error(scanLabel(region)+': crop too small');
+   root.textContent=scanText('Detecting: ','正在识别：','検出中：')+scanLabel(region);
+   const prep=scanCanvasForAI(crop,640);
+   const output=await session.run({[session.inputNames[0]]:new window.ort.Tensor('float32',prep.data,[1,3,640,640])});
+   const boxes=scanDecodeDetections(output[session.outputNames[0]],prep,crop.width,crop.height);
+   scanFoundBoxes[region]=boxes;
+   if(boxes.length>SCAN_REGION_LIMITS[region])throw new Error(scanLabel(region)+': '+scanText('too many detected tiles','识别张数超出上限','検出枚数が上限を超えました')+' ('+boxes.length+' / '+SCAN_REGION_LIMITS[region]+')');
+   if(boxes.length===0)throw new Error(scanLabel(region)+': '+scanText('no tile was detected; adjust that region and retry','没有检测到牌，请调整该选区','牌が検出されませんでした'));
+   for(const b of boxes){
+    const raw=scanCropDetectedTile(crop,b),red=typeof b.code==='string'&&/^0[mps]$/.test(b.code);
+    const code=red?'5'+b.code[1]:(b.code||'');
+    browserScanRows.push({region,image:raw,enhanced:scanEnhanceTilePhoto(raw),code,suggestion:code,confidence:b.confidence,red,location:b});
+   }
   }
-  if(boxes.length>14){
-   root.innerHTML=`<div class="scan-review-warning">${scanText('Detected ','检测到 ','検出：')}${boxes.length}${scanText(' candidates (maximum 14). Crop to ONLY your hand and retry.',' 个候选框（最多14）。请只框住自己的手牌并重新识别。',' 枚（最大14）。手牌のみ切り抜いて再試行してください。')}</div>`;
-   scanRenderBoxes(cropped,boxes,root);return;
-  }
-  browserScanRows=boxes.map(b=>{
-   const raw=scanCropDetectedTile(cropped,b);
-   const red=typeof b.code==='string'&&/^0[mps]$/.test(b.code);
-   const code=red?'5'+b.code[1]:(b.code||'');
-   return {image:raw,enhanced:scanEnhanceTilePhoto(raw),code:code,suggestion:code,confidence:b.confidence,red,location:b};
-  });
   renderBrowserScanProposals();
  }catch(e){
-  console.warn('Mahjong AI tile detection unavailable',e);
-  root.innerHTML=`<div class="scan-review-warning">${scanText('AI detector could not load or run. Check your internet connection and retry; this version does not fabricate recognition results.','AI 模型加载或运行失败。请检查网络后重试；新版不会编造识别结果。','AIモデルを実行できません。ネット接続を確認して再試行してください。')}<div style="font-size:11px;margin-top:6px;overflow-wrap:anywhere">${String(e?.message||e).replace(/[&<>"']/g,'')}</div></div>`;
+  console.warn('Multi-region scan',e);
+  const message=String(e?.message||e).replace(/[&<>"']/g,'');
+  root.innerHTML=`<div class="scan-review-warning">${scanText('Recognition incomplete. No data was imported. Adjust regions and retry.','识别未完成，未导入任何数据。请调整选区后重试。','認識が不完全です。データは取り込まれていません。')}<p>${message}</p></div>`;
  }finally{if(btn)btn.disabled=false;}
 }
+
 function scanShowTileLarge(c,index){
  const row=browserScanRows[index];
  const layer=document.createElement('div');layer.className='scan-img-lightbox';layer.setAttribute('role','dialog');layer.setAttribute('aria-label',`Tile ${index+1} zoom`);
@@ -1175,53 +1245,107 @@ function scanOpenTilePalette(index){
  layer.append(panel);layer.addEventListener('click',e=>{if(e.target===layer)layer.remove();});
  document.body.append(layer);close.focus();
 }
+// Spatial order, geometric gaps, and validated Chi/Pon/Kan structures determine meld segmentation.
+function scanBuildMeldGroups(rows){
+ if(!rows.length)return {ok:true,groups:[]};
+ const ordered=rows.slice().sort((a,b)=>a.location.y+a.location.h/2-(b.location.y+b.location.h/2));
+ // Group near-equal Y centers into visual lines before sorting horizontally.
+ const lines=[];for(const row of ordered){const cy=row.location.y+row.location.h/2;let line=lines.find(l=>Math.abs(l.y-cy)<Math.max(l.h,row.location.h)*.42);
+  if(!line){line={y:cy,h:row.location.h,items:[]};lines.push(line);}line.items.push(row);line.y=(line.y*(line.items.length-1)+cy)/line.items.length;}
+ const sorted=lines.sort((a,b)=>a.y-b.y).flatMap(l=>l.items.sort((a,b)=>a.location.x-b.location.x));
+ const cache=new Map();
+ function solve(i){if(i===sorted.length)return {score:0,groups:[]};if(cache.has(i))return cache.get(i);
+  let best=null;for(const count of [3,4]){if(i+count>sorted.length)continue;const part=sorted.slice(i,i+count),codes=part.map(r=>r.code||r.suggestion);
+   if(!codes.every(c=>/^[1-9][mps]$|^[1-7]z$/.test(c)))continue;
+   const shape=baseMeldInfo(codes);if(!['chi','pon','candidate-kan'].includes(shape.state))continue;
+   const tail=solve(i+count);if(!tail||tail.groups.length>=4)continue;
+   // Prefer segment boundaries separated by a larger gap on the photo.
+   let score=tail.score;
+   if(i+count<sorted.length){const last=part[part.length-1].location,next=sorted[i+count].location,splitGap=next.x-(last.x+last.w);
+    score+=Math.max(-2,Math.min(4,splitGap/Math.max(.1,last.w)*.4));}
+   const result={score,groups:[{tiles:codes,kanType:shape.state==='candidate-kan'?'kan':''},...tail.groups]};
+   if(!best||result.score>best.score)best=result;
+  }
+  cache.set(i,best);return best;
+ }
+ const best=solve(0);
+ if(!best||best.groups.length>4)return {ok:false,message:scanText('Open meld tiles could not be grouped into valid Chi, Pon or Kan. Adjust the region or correct tile types.','副露区无法自动分成合法的吃、碰、杠，请调整选区或修正牌种。','副露を順子・刻子・槓子に分けられません。')};
+ return {ok:true,groups:best.groups};
+}
+function scanValidateImport(){
+ const rows=key=>browserScanRows.filter(r=>r.region===key);
+ for(const key of SCAN_REGION_KEYS.filter(k=>scanRegions[k]?.enabled)){const rr=rows(key);if(!rr.length)return {ok:false,message:scanLabel(key)+' '+scanText('is empty','为空','は空です')};
+  if(rr.length>SCAN_REGION_LIMITS[key])return {ok:false,message:scanLabel(key)+': '+scanText('too many tiles','牌数超限','牌数超過')};
+  const unknown=rr.findIndex(r=>!(/^[1-9][mps]$|^[1-7]z$/.test(r.code||r.suggestion||'')));
+  if(unknown!==-1)return{ok:false,message:scanLabel(key)+' #'+(unknown+1)+': '+scanText('choose a tile type','请先确认牌种','牌種を選択してください')};
+ }
+ const hand=rows('concealed').map(r=>r.code||r.suggestion),openResult=scanBuildMeldGroups(rows('meld'));
+ if(!openResult.ok)return openResult;
+ const groups=openResult.groups;
+ if(hand.length>14-3*groups.length)return {ok:false,message:scanText('Too many concealed tiles for the number of melds.','门前区牌数与副露数量不符。','門前牌が多すぎます。')};
+ const counts={};for(const code of [...hand,...groups.flatMap(g=>g.tiles)]){counts[code]=(counts[code]||0)+1;if(counts[code]>4)return {ok:false,message:scanText('More than four copies of ','同种牌超过四张：','同じ牌が4枚を超えています：')+code};}
+ const phys=hand.length+groups.reduce((n,g)=>n+g.tiles.length,0),kans=groups.filter(g=>g.tiles.length===4).length;
+ if(phys>14+kans)return{ok:false,message:scanText('Total hand + meld tiles exceed the legal limit.','门前区和副露区总牌数超限。','牌の合計が上限を超えています。')};
+ if(scanSettings.riichi!=='no'&&groups.length)return{ok:false,message:scanText('Riichi cannot be declared with open melds. To import, disable Riichi or remove open melds.','副露状态不能立直，请取消立直或取消副露框。','副露がある場合は立直できません。')};
+ if(scanSettings.rinshan&&(scanSettings.method!=='tsumo'||kans===0))return{ok:false,message:scanText('Rinshan requires Tsumo and at least one Kan.','岭上开花需要自摸且存在杠。','嶺上開花にはツモと槓が必要です。')};
+ if(scanSettings.haitei&&scanSettings.rinshan)return{ok:false,message:scanText('Haitei/Houtei cannot combine with Rinshan.','海底/河底不能与岭上同时选择。','海底と嶺上は併用できません。')};
+ const dora=rows('dora').map(r=>r.code||r.suggestion),ura=rows('ura').map(r=>r.code||r.suggestion);
+ const redCount=[...rows('concealed'),...rows('meld')].filter(r=>r.red).length;
+ if(redCount>3)return{ok:false,message:scanText('At most three red fives can be imported.','赤五最多三张。','赤5は最大3枚です。')};
+ if(scanSettings.riichi!=='no'&&dora.length!==ura.length)return {ok:false,message:scanText('Riichi requires equal Dora and Ura-dora indicator counts.','立直后宝牌和里宝牌指示牌数量必须相同。','立直時はドラ表示牌と裏ドラ表示牌の枚数が同じである必要があります。')};
+ const winning=$('scanWinningTile')?.value||'';
+ if(winning&&!hand.includes(winning))return{ok:false,message:scanText('The winning tile must be in the concealed hand.','和牌张必须在门前区内。','和了牌は門前牌に含めてください。')};
+ return{ok:true,hand,groups,dora,ura,winning,redCount};
+}
+function scanApplyAll(){
+ scanReadSettings();const validation=scanValidateImport();if(!validation.ok)return validation;
+ const {hand,groups,dora,ura,winning,redCount}=validation;
+ // Commit is atomic: no website state is modified before every validation succeeds.
+ concealed=hand.slice();openMelds=groups.map(g=>({tiles:g.tiles.slice(),kanType:g.kanType}));target='concealed';
+ $('dora').value=dora.join(' ');$('ura').value=ura.join(' ');$('red').value=redCount;
+ for(const id of ['riichi','method','dealer','seatWind','roundWind','honba','sticks'])$(id).value=scanSettings[id];
+ for(const id of ['ippatsu','rinshan','haitei'])$(id).checked=scanSettings[id];
+ switchTab('regular');renderTiles();if(winning)$('winningTile').value=winning;
+ updateIndicatorPreview();updateSpecialControls();renderPicker();calculate();
+ return{ok:true,count:hand.length+groups.reduce((n,g)=>n+g.tiles.length,0)+dora.length+ura.length};
+}
 function renderBrowserScanProposals(){
- const root=$('scanProposals'),unknown=browserScanRows.filter(r=>!r.code).length;
- // A low-confidence AI prediction is still selectable/importable, but visibly
- // marked for review. Only genuinely unknown classes require manual selection.
- const lowConfidence=browserScanRows.filter(r=>r.code&&r.confidence<.58).length;
- const cropped=scanGetCropCanvas();
- root.innerHTML=`${(!scanClassNamesVerified||!scanModelClassNames.length)?'<div class="scan-review-warning">'+scanText('The model class names could not be verified. AI located tiles, but please choose every tile type manually.','无法验证模型的类别映射。AI 已定位牌框，但请逐张选择牌种。','AIが位置を検出しましたが牌種を手動選択してください。')+'</div>':''}<div class="scan-review-warning">${scanText('AI detected ','AI 已按位置检测出 ','AI検出：')}${browserScanRows.length}${scanText(' separate tile positions. Review AI predictions before importing. The Import button directly adds the recognized tiles to the concealed hand.',' 个独立牌框。请核对 AI 预测；点击导入后会直接填入门前区并关闭照片界面。',' 個の牌位置。AI予測を確認し、「取り込む」を押すと門前の牌に直接反映されます。')} ${unknown?`<b>(${unknown} ${scanText('missing tile types','张未识别牌种','枚の牌種が未検出')})</b>`:''} ${lowConfidence?`<b>(${lowConfidence} ${scanText('low-confidence predictions','张低置信度预测','枚の低信頼度予測')})</b>`:''}</div>
- <div class="scan-detection-results" id="scanDetectionResults"></div>
- <div class="scan-review-grid" id="scanReviewGrid"></div>
- <p class="scan-tip">${scanText('Previews use high-quality enlargement and mild sharpening; truly missing detail cannot be reconstructed. Red fives are treated as fives in the hand; set red dora count manually.','单牌预览使用高质量放大和适度锐化；原图缺失的细节无法真正还原。赤五按普通五计入牌型，赤宝牌数量请手动设置。','牌画像を拡大・シャープ化しますが、失われた情報は復元できません。赤ドラは手動設定してください。')}</p>
- <div class="row"><button class="btn primary" type="button" id="scanImport">${scanText('Import tiles into hand','导入到门前区','門前牌に取り込む')}</button><button class="btn secondary" type="button" id="scanRetry">${scanText('Adjust crop again','重新调整裁剪框','切り抜きを調整')}</button></div><div id="scanImportError" class="status bad" role="alert" hidden style="margin-top:10px"></div>`;
- if(cropped)scanRenderBoxes(cropped,scanFoundBoxes,$('scanDetectionResults'));
- const grid=$('scanReviewGrid');
- browserScanRows.forEach((r,i)=>{
-  const item=document.createElement('div');item.className='scan-review-item';
-  const heading=document.createElement('span');heading.className='scan-tile-title';heading.textContent=`${scanText('Tile','第','牌')} ${i+1}`;
-  const crop=document.createElement('canvas'),source=r.enhanced||r.image;
-  crop.width=source.width;crop.height=source.height;crop.getContext('2d').drawImage(source,0,0);
-  crop.title=scanText('Click to enlarge','点击放大牌面','クリックで拡大');crop.onclick=()=>scanShowTileLarge(r.image,i);
-  const conf=document.createElement('span');conf.className='scan-tile-quality';
-  conf.textContent=`AI ${Math.round((r.confidence||0)*100)}%`+(r.red?scanText(' · red five',' · 赤五',' · 赤五'):'')+(r.confidence<.58?scanText(' · low confidence, review',' · 置信度较低，请核对',' · 低信頼度・要確認'):'')+(!r.code?scanText(' · choose tile',' · 请选择牌种',' · 牌種を選択'):'');
-  const pick=document.createElement('button');pick.type='button';pick.className='scan-select-tile'+(!r.code?' unconfirmed':'');
-  pick.textContent=r.code?`${tileName(r.code)} (${r.code})`:scanText('Confirm: ','确认：','確認：')+(r.suggestion?`${tileName(r.suggestion)} (${r.suggestion})`:'?');
-  pick.onclick=()=>scanOpenTilePalette(i);
-  item.append(heading,crop,conf,pick);grid.append(item);
- });
+ const root=$('scanProposals');if(!root)return;
+ const count=browserScanRows.length,unknown=browserScanRows.filter(r=>!r.code).length;
+ root.innerHTML=`<h3>${scanText('Recognition results','识别结果','認識結果')} (${count})</h3>
+ ${(!scanClassNamesVerified||!scanModelClassNames.length)?'<div class="scan-review-warning">'+scanText('AI class names could not be verified. Please select tile types manually.','AI 类别表无法验证，请手动确认牌种。','牌種を手動選択してください。')+'</div>':''}
+ <p class="scan-tip">${scanText('Each preview is cropped from ONE detected tile position. Tap to enlarge or correct. No tiles are imported until you press Import.','每个预览都只裁切一个 AI 检测到的位置。点击可放大或更正；点击 Import 前不会修改网站。','1枚ずつ個別に検出しています。')}</p>
+ <div id="scanGroupedResults"></div>
+ <div class="scan-settings" id="scanWinningChooser"><label>${scanText('Winning tile','和牌张','和了牌')} <select id="scanWinningTile"><option value="">${scanText('Not selected / keep unspecified','不选择','未選択')}</option></select></label></div>
+ <div class="row" style="margin-top:10px"><button class="btn primary" type="button" id="scanImport">${scanText('Import everything into Regular Calculation','一键导入到常规计算','すべて通常計算へ取り込む')}</button><button class="btn secondary" type="button" id="scanRetry">${scanText('Adjust regions','返回调整选区','範囲を調整')}</button></div>
+ <div id="scanImportError" class="status bad" role="alert" hidden style="margin-top:10px"></div>`;
+ const groupRoot=$('scanGroupedResults');
+ for(const key of SCAN_REGION_KEYS.filter(k=>scanRegions[k]?.enabled)){
+  const section=document.createElement('section');section.className='scan-results-group scan-legend-'+key;
+  const heading=document.createElement('h3');heading.textContent=scanLabel(key)+' ('+browserScanRows.filter(r=>r.region===key).length+')';section.append(heading);
+  const map=document.createElement('div');const crop=scanGetRegionCanvas(key);if(crop)scanRenderBoxes(crop,scanFoundBoxes[key],map);section.append(map);
+  const grid=document.createElement('div');grid.className='scan-review-grid';
+  browserScanRows.forEach((r,i)=>{if(r.region!==key)return;
+   const item=document.createElement('div');item.className='scan-review-item';
+   const heading=document.createElement('span');heading.className='scan-tile-title';heading.textContent=scanText('Tile ','第 ','牌 ')+(i+1);
+   const c=document.createElement('canvas'),from=r.enhanced||r.image;c.width=from.width;c.height=from.height;c.getContext('2d').drawImage(from,0,0);c.onclick=()=>scanShowTileLarge(r.image,i);
+   const confidence=document.createElement('span');confidence.className='scan-tile-quality';confidence.textContent='AI '+Math.round((r.confidence||0)*100)+'%'+(r.confidence<.58?scanText(' · verify',' · 请核对',' · 要確認'):'');
+   const pick=document.createElement('button');pick.type='button';pick.className='scan-select-tile'+(!r.code?' unconfirmed':'');pick.textContent=r.code?tileName(r.code)+' ('+r.code+')':scanText('Choose tile','请选择牌','牌種を選択');pick.onclick=()=>scanOpenTilePalette(i);
+   item.append(heading,c,confidence,pick);grid.append(item);
+  });section.append(grid);groupRoot.append(section);
+ }
+ const select=$('scanWinningTile'),values=[...new Set(browserScanRows.filter(r=>r.region==='concealed').map(r=>r.code).filter(Boolean))];
+ for(const code of values){const op=document.createElement('option');op.value=code;op.textContent=tileName(code)+' ('+code+')';select.append(op);}
+ if(values.includes(scanSettings.winning))select.value=scanSettings.winning;
+ select.onchange=()=>{scanSettings.winning=select.value;};
  $('scanRetry').onclick=()=>{root.innerHTML='';$('scanPhotoFrame')?.scrollIntoView({block:'center',behavior:'smooth'});};
  $('scanImport').onclick=()=>{
-  const errorBox=$('scanImportError');
-  function showImportError(message){errorBox.textContent=message;errorBox.hidden=false;errorBox.scrollIntoView({block:'nearest'});}
-  // Never create a tile from an unknown class; identified predictions can be
-  // imported with one click, including low-confidence ones the player accepts.
-  const codes=browserScanRows.map(r=>r.code||r.suggestion||'');
-  const firstUnknown=codes.findIndex(c=>!(/^[1-9][mps]$|^[1-7]z$/).test(c));
-  if(firstUnknown!==-1){
-   showImportError(scanText(`Tile ${firstUnknown+1} has no identifiable type. Tap its tile selector first.`,`第 ${firstUnknown+1} 张牌尚无法识别。请先点击该牌的选牌按钮指定牌种。`,`牌 ${firstUnknown+1} の種類が不明です。牌セレクターで指定してください。`));return;
-  }
-  const result=applyScannedTiles(codes);
-  if(!result.ok){showImportError(result.message);return;}
-  // Completing import is a navigation, not an extra confirmation step.
+  const result=scanApplyAll(),error=$('scanImportError');
+  if(!result.ok){error.textContent=result.message;error.hidden=false;error.scrollIntoView({block:'nearest'});return;}
   closeBrowserScan();
-  switchTab('regular');
-  const concealedStep=$('concealedStep');
-  let feedback=$('scanImportFeedback');
-  if(!feedback){feedback=document.createElement('div');feedback.id='scanImportFeedback';feedback.className='status good';feedback.setAttribute('role','status');feedback.style.margin='10px 0';concealedStep.querySelector('#scanEntry').insertAdjacentElement('afterend',feedback);}
-  feedback.textContent=scanText(`${codes.length} recognized tiles imported into Closed Area.`,`已将 ${codes.length} 张识别牌直接导入门前区。`,`認識した ${codes.length} 枚を門前牌に取り込みました。`);
-  concealedStep.scrollIntoView({block:'start',behavior:'auto'});
+  let feedback=$('scanImportFeedback');if(!feedback){feedback=document.createElement('div');feedback.id='scanImportFeedback';feedback.className='status good';feedback.setAttribute('role','status');$('scanEntry').insertAdjacentElement('afterend',feedback);}
+  feedback.textContent=scanText('Imported all selected regions and winning settings into Regular Calculation.','已将全部选中区域与和牌设置导入常规计算。','選択した範囲と和了条件を通常計算に取り込みました。');
+  $('concealedStep').scrollIntoView({block:'start',behavior:'auto'});
  };
 }
 
